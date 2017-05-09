@@ -2,19 +2,19 @@ Mentors, please edit this wiki page, and add your ideas to the table below.
 
 Students, please look for a project that interests you in the table below. Before emailing project mentors, please do at least one project Test and post a link to your solution on the proposal's wiki page. 
 
-| Student              | Proposal                                                                            | Results | Mentors                                                                   | Non-R languages?                     |
-|----------------------+-------------------------------------------------------------------------------------+---------+---------------------------------------------------------------------------+--------------------------------------|
-|                      | [[MENTORS: Copy this template!]]                                                        |         |                                                                           |                                      |
-|                      | [[SPArse Modeling Sofware]]                                                             |         |                                                                           | C++                                  |
-|                      | [[Multi-task learning]]                                                                 |         |                                                                           | C++                                  |
-|                      | [[Caffe deep neural networks]]                                                          |         |                                                                           | C++                                  |
-|                      | [[Space time data over complex domains]]                                                |         | Laura Sangalli, Luca Formaggia, Eardi Lila                                | R, C++                               |
-|                      | [[Multi-Armed-Bandit]]                                                                  |         | Wei Qian, Nathaniel Helwig                                                | R, C++                               |
-|                      | [[Management and comparison of MCMC runs from multiple packages]]                       |         | Perry de Valpine, Daniel Turek                                            | html, possibly shiny                 |
-|                      | [[Clustering Model for ordinal data]]                                                   |         | [[http://eric.univ-lyon2.fr/~jjacques/][Julien Jacques]] & [[http://math.univ-lille1.fr/~biernack/][Christophe Biernacki]]                                     | shiny, RcppArmadillo                 |
-|                      | [[Constrained changepoint detection]]                                                   |         | TD Hocking, G Rigaill                                                     | C++                                  |
-|                      | [[Meucci Project]]                                                                      |         | [[https://github.com/erolbicero][E Biceroglu]], [[https://github.com/braverock][B Peterson]], [[https://github.com/ArdiaD][D Ardia]]                                          | C++, potentially jupyter             |
-|                      | [[Symbolic Computation in R]]                                                           |         | Isuru Fernando                                                            | C++                                  |
+| Proposal                          | Status         | Mentors                                    | Non-R languages?         |
+|-----------------------------------+----------------+--------------------------------------------+--------------------------|
+| [[MENTORS: Copy this template!]]      |                |                                            |                          |
+| [[SPArse Modeling Sofware]]           | need mentors   |                                            | C++                      |
+| [[Multi-task learning]]               | need mentors   |                                            | C++                      |
+| [[Caffe deep neural networks]]        | need mentors   |                                            | C++                      |
+| [[Complex space time]]                | need students  | Laura Sangalli, Luca Formaggia, Eardi Lila | R, C++                   |
+| [[Multi-Armed-Bandit]]                | need students  | Wei Qian, Nathaniel Helwig                 | R, C++                   |
+| [[Comparing MCMC runs]]               | need students  | Perry de Valpine, Daniel Turek             | html, possibly shiny     |
+| [[Clustering Model for ordinal data]] | need students  | [[http://eric.univ-lyon2.fr/~jjacques/][Julien Jacques]] & [[http://math.univ-lille1.fr/~biernack/][Christophe Biernacki]]      | shiny, RcppArmadillo     |
+| [[Constrained changepoint detection]] | need students  | TD Hocking, G Rigaill                      | C++                      |
+| [[Meucci Project]]                    | need students  | [[https://github.com/erolbicero][E Biceroglu]], [[https://github.com/braverock][B Peterson]], [[https://github.com/ArdiaD][D Ardia]]           | C++, potentially jupyter |
+| [[Symbolic Computation in R]]         | need co-mentor | Isuru Fernando                             | C++                      |
 
 Project ideas have a 'Status' column which describes the current status of mentor and student interest. 
 Project ideas where no student has yet contacted mentors should be listed as 'needs students'.  Project ideas where one or more potential students are communicating with mentors should have a status of 'potential student' or 'two[three,etc] potential students. You can still communicate your interest to mentors to apply to projects with status "potential student" -- that implies that there is another student who has already shown some capability for that project (see below for more details on how we evaluate applications). Projects that need to identify another mentor (e.g. to find a mentor with a specific skill, or from a different institution) should be marked with a status of 'need mentor' and the idea page should provide details in the 'Mentors' section.
