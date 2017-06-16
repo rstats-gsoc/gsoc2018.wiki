@@ -24,7 +24,7 @@ R.
 
 The transformation forest model of Hothorn and Zeileis implements a
 decision tree model which can be trained on censored outputs
-(https://arxiv.org/abs/1701.02110). The [[https://r-forge.r-project.org/R/?group_id=1322][trtf]] package on R-Forge
+([[https://arxiv.org/abs/1701.02110]]). The [[https://r-forge.r-project.org/R/?group_id=1322][trtf]] package on R-Forge
 implements this nonlinear model.
 
 There are several linear models which can be trained on censored outputs.
