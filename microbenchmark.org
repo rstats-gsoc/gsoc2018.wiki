@@ -1,8 +1,7 @@
 ** Background
 
 The microbenchmark package is an extremely valuable tool for
-performance testing R code, but it does not compile on solaris
-https://cran.r-project.org/web/checks/check_results_microbenchmark.html
+performance testing R code, but [[https://cran.r-project.org/web/checks/check_results_microbenchmark.html][it does not compile on solaris]].
 
 ** Related work
 
