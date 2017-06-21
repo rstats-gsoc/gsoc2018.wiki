@@ -21,8 +21,9 @@ not provide a solver for the other models (e.g. Poisson).
 ** Details of your coding project
 
 Get Segmentor3IsBack working on solaris/windows.
-- Setup a github repo for Segmentor3IsBack, with [[https://docs.travis-ci.com/user/languages/r/][TravisCI for testing]]
-  and [[https://github.com/jimhester/covr][Coveralls for code coverage]].
+- Setup a github repo for Segmentor3IsBack, with [[https://docs.travis-ci.com/user/languages/r/][TravisCI for
+  GNU/Linux testing]], [[https://github.com/krlmlr/r-appveyor][Appveyor for windows testing]] and [[https://github.com/jimhester/covr][Coveralls for
+  code coverage]].
 - Write some extensive test cases using library(testthat) and
   library(neuroblastoma). Goal: 100% coverage in both R and C++ code
   by the end of summer.
@@ -56,8 +57,8 @@ MENTORS: please think of some tests for prospective students.
   data and the segmentation models.
 - Medium: copy the Segmentor3IsBack package to one of your GitHub
   repos. Setup Travis and Coveralls, and create a README with badges.
-- Hard: Write a test that fails on windows, and send the package to
-  win-builder for checking.
+- Hard: Write a test that fails on windows. Show that the package
+  fails on both Appveyor and win-builder.
 
 ** Solutions of tests
 
