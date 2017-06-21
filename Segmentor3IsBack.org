@@ -56,7 +56,8 @@ MENTORS: please think of some tests for prospective students.
   data(chr11ChIPseq, package="PeakSegDP") for count data. Plot the
   data and the segmentation models.
 - Medium: copy the Segmentor3IsBack package to one of your GitHub
-  repos. Setup Travis and Coveralls, and create a README with badges.
+  repos. Setup Travis, Appveyor and Coveralls, and create a README
+  with badges.
 - Hard: Write a test that fails on windows. Show that the package
   fails on both Appveyor and win-builder.
 
