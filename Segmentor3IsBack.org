@@ -20,10 +20,13 @@ not provide a solver for the other models (e.g. Poisson).
 
 ** Details of your coding project
 
-Get Segmentor3IsBack working on solaris/windows.
+Get Segmentor3IsBack passing all CRAN checks on solaris/windows.
 - Setup a github repo for Segmentor3IsBack, with [[https://docs.travis-ci.com/user/languages/r/][TravisCI for
   GNU/Linux testing]], [[https://github.com/krlmlr/r-appveyor][Appveyor for windows testing]] and [[https://github.com/jimhester/covr][Coveralls for
   code coverage]].
+- Add some trivial edge cases as tests, for example
+  Segmentor(c(1,2,2), Kmax=3, model=1) should return a valid 3-segment
+  model, but it currently does not.
 - Write some extensive test cases using library(testthat) and
   library(neuroblastoma). Goal: 100% coverage in both R and C++ code
   by the end of summer.
