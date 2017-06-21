@@ -26,7 +26,7 @@ Get Segmentor3IsBack passing all CRAN checks on solaris/windows.
   code coverage]].
 - Add some trivial edge cases as tests, for example
   Segmentor(c(1,2,2), Kmax=3, model=1) should return a valid 3-segment
-  model, but it currently does not.
+  model, [[https://gist.github.com/tdhock/e2128057c13194a3455a5e465221310a][but it currently does not]].
 - Write some extensive test cases using library(testthat) and
   library(neuroblastoma). Goal: 100% coverage in both R and C++ code
   by the end of summer.
