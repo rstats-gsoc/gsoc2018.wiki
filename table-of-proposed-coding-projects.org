@@ -16,6 +16,7 @@ Students, please look for a project that interests you in the table below. Befor
 | [[Constrained changepoint detection]] | need students  | TD Hocking, G Rigaill                      | C++                      |
 | [[Max margin interval trees]]         | need students  | TD Hocking                                 |                          |
 | [[microbenchmark]]                    | need mentors   |                                            |                          |
+| [[Segmentor3IsBack]]                  | need mentors   | TD Hocking                                 |                          |
 | [[Meucci Project]]                    | need students  | [[https://github.com/erolbicero][E Biceroglu]], [[https://github.com/braverock][B Peterson]], [[https://github.com/ArdiaD][D Ardia]]           | C++, potentially jupyter |
 | [[Symbolic Computation in R]]         | need co-mentor | Isuru Fernando                             | C++                      |
 
