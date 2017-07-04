@@ -45,18 +45,20 @@ a Python implementation.
 
 ** Mentors
 
-- Toby Hocking <toby.hocking@r-project.org> is a co-author of the Max
+- Alexandre Drouin <alexandre.drouin.8@ulaval.ca> is a co-author of the Max
+  Margin Interval Trees paper, and author of the Python mmit module and C++ code.
+- Torsten Hothorn <Torsten.Hothorn@r-project.org> is an expert at implementing
+  decision tree algos in R -- he is the author of the trtf/partykit packages.
+- Backup mentor: Toby Hocking <toby.hocking@r-project.org> is a co-author of the Max
   Margin Interval Trees paper, author of the R package
   penaltyLearning, and mentor of the students that implemented the
   iregnet package (GSOC2016-2017).
-- TODO Other Dev <other.dev@gmail.com> is an expert at implementing
-  decision tree algos in R.
 
 ** Tests
 
 partykit, iregnet, IntervalRegressionCV ?
 
-- Easy: ...
+- Easy: run some R code that shows you know how to train and test a decision tree model (rpart, partykit, etc). Bonus points if you can get trtf running for an interval regression problem.
 - Medium: something a bit more complicated. You can encourage students to write a script or some functions that show their R coding abilities.
 - Hard: Can the student write a package with Rd files, tests, and vigettes? If your package interfaces with non-R code, can the student write in that other language?
 
