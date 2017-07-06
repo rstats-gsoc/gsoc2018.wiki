@@ -24,8 +24,9 @@ R.
 
 The transformation forest model of Hothorn and Zeileis implements a
 decision tree model which can be trained on censored outputs
-([[https://arxiv.org/abs/1701.02110]]). The [[https://r-forge.r-project.org/R/?group_id=1322][trtf]] package on R-Forge
-implements this nonlinear model.
+([[https://arxiv.org/abs/1701.02110]]). The [[https://r-forge.r-project.org/R/?group_id=1322][trtf]] package on R-Forge implements this nonlinear model.
+
+TODO: list of packages that extend partykit.
 
 There are several linear models which can be trained on censored outputs.
 - [[https://github.com/anujkhare/iregnet][iregnet]] implements elastic net regularized Accelerated Failure Time
@@ -35,7 +36,18 @@ There are several linear models which can be trained on censored outputs.
 
 ** Details of your coding project
 
-TODO: can we implement this in the framework of partykit?
+Implement the Max Margin Interval Tree model in the framework of partykit: mmit R package with
+- mmit() to train a tree model (for a given set of hyper-parameters).
+- cv.mmit() to train a tree model using K-fold cross-validation to select hyper-parameters.
+- mmif() for random forest.
+- boosting?
+- documentation and tests for each function.
+- dev on github with code quality assurance (code coverage and travis for testing).
+- vignette to explain typical package usage.
+
+TODO: describe the equivalent functions in the python module.
+
+TODO: describe the hyper-parameters of the tree model. (depth, cost-complexity pruning penalty, etc)
 
 ** Expected impact
 
@@ -51,7 +63,8 @@ a Python implementation.
   decision tree algos in R -- he is the author of the trtf/partykit packages.
 - Backup mentor: Toby Hocking <toby.hocking@r-project.org> is a co-author of the Max
   Margin Interval Trees paper, author of the R package
-  penaltyLearning, and mentor of the students that implemented the
+  penaltyLearning (which implements a linear interval regression algo),
+  and mentor of the students that implemented the
   iregnet package (GSOC2016-2017).
 
 ** Tests
