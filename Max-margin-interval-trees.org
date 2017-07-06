@@ -71,9 +71,22 @@ a Python implementation.
 
 partykit, iregnet, IntervalRegressionCV ?
 
-- Easy: run some R code that shows you know how to train and test a decision tree model (rpart, partykit, etc). Bonus points if you can get trtf running for an interval regression problem.
-- Medium: something a bit more complicated. You can encourage students to write a script or some functions that show their R coding abilities.
-- Hard: Can the student write a package with Rd files, tests, and vigettes? If your package interfaces with non-R code, can the student write in that other language?
+- Easy: run some R code that shows you know how to train and test a
+  decision tree model (rpart, partykit, etc). Bonus points if you can
+  get trtf running for an interval regression problem,
+  for example data(neuroblastomaProcessed, package="penaltyLearning").
+- Medium: Read the [[https://cran.r-project.org/web/packages/partykit/vignettes/partykit.pdf][partykit vignette]] to learn how to implement a new
+  tree model using the partykit framework. Use it to re-implement a
+  simple version of Breiman's CART algorithm (rpart R
+  package). Demonstrate the equivalence of your code and rpart on the
+  data set in example(rpart).
+- Hard: Read the help page of the survival::survreg function, which
+  can be used to fit a linear model for censored outputs. Use it as a
+  sub-routine to implement a (slow) regression tree for interval
+  censored output data. Search for the best possible split over all
+  features -- the best split is the one that maximizes the logLik of
+  the survreg model. Demonstrate that your regression tree model works
+  on a small subset of data(neuroblastomaProcessed, package="penaltyLearning").
 
 ** Solutions of tests
 
