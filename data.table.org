@@ -11,10 +11,12 @@ aren't they good enough?
 ** Details of your coding project
 
 Find one or more students to fix/close some of the hundreds of
-outstanding [[https://github.com/Rdatatable/data.table/issues][issues]]. TODO: details about which issues are a priority
-for a 3-month project? Are there separate groups of issues that would
-be good to assign to separate students? Maybe one student could work
-on code coverage?
+outstanding [[https://github.com/Rdatatable/data.table/issues][issues]]. TODO add more details.
+- details about which issues are a priority for a 3-month project.
+- Are there separate groups of issues that would be good to assign to
+  separate students? 
+- Maybe one student could work on code coverage and/or performance
+  testing ([[https://github.com/analyticalmonk/Rperform][Rperform]]).
 
 ** Expected impact
 
