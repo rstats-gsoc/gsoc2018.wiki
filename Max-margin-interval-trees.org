@@ -26,7 +26,7 @@ The transformation forest model of Hothorn and Zeileis implements a
 decision tree model which can be trained on censored outputs
 ([[https://arxiv.org/abs/1701.02110]]). The [[https://r-forge.r-project.org/R/?group_id=1322][trtf]] package on R-Forge implements this nonlinear model.
 
-TODO: list of packages that extend partykit.
+TODO: list of packages that extend partykit. (will be useful for the student to study examples of how to extend partykit)
 
 There are several linear models which can be trained on censored outputs.
 - [[https://github.com/anujkhare/iregnet][iregnet]] implements elastic net regularized Accelerated Failure Time
