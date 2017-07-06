@@ -57,6 +57,9 @@ a Python implementation.
 
 ** Mentors
 
+Students, please contact mentors below after completing at least one
+of the tests below.
+
 - Alexandre Drouin <alexandre.drouin.8@ulaval.ca> is a co-author of the Max
   Margin Interval Trees paper, and author of the Python mmit module and C++ code.
 - Torsten Hothorn <Torsten.Hothorn@r-project.org> is an expert at implementing
@@ -69,7 +72,8 @@ a Python implementation.
 
 ** Tests
 
-partykit, iregnet, IntervalRegressionCV ?
+Students, please do one or more of the following tests before
+contacting the mentors above.
 
 - Easy: run some R code that shows you know how to train and test a
   decision tree model (rpart, partykit, etc). Bonus points if you can
