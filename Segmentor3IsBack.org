@@ -31,6 +31,7 @@ Get Segmentor3IsBack passing all CRAN checks on solaris/windows.
   library(neuroblastoma). Goal: 100% coverage in both R and C++ code
   by the end of summer.
 - Can test on windows via [[https://win-builder.r-project.org/][win-builder]].
+- Compile package with GCC 6, and fix warnings report from CRAN repository.
 - Figure out a way to access a solaris machine for testing.
 
 ** Expected impact
@@ -40,9 +41,7 @@ Segmentor3IsBack package.
 
 ** Mentors
 
-- One of the authors of Segmentor3IsBack who knows its R/C++ code:
-  Alice Cleynen <alice.cleynen@umontpellier.fr>, Guillem Rigaill,
-  Michel Koskas.
+- Alice Cleynen <alice.cleynen@umontpellier.fr>, one of the authors of Segmentor3IsBack who knows its R/C++ code.
 - Toby Dylan Hocking <toby.hocking@r-project.org> is a user of
   Segmentor3IsBack, is familiar with Travis/Coveralls, and can suggest
   some tests.
