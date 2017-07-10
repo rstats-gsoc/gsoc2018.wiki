@@ -45,6 +45,16 @@ Implement the Max Margin Interval Tree model in the framework of partykit: mmit 
 - dev on github with code quality assurance (code coverage and travis for testing).
 - vignette to explain typical package usage.
 
+*** Python module
+
+The [[https://github.com/aldro61/mmit/][Python module]] is organized as follows:
+
+1. *mmit.learning*: This submodule implements the MaxMarginIntervalTree class that allows to learn decision trees and compute predictions. This class is compatible with the Scikit-Learn API (see here). A tree can be learned using the **fit** method and predictions can be computed using the **predict** method.
+
+2. *mmit.metrics*: This submodule implements metrics to measure the accuracy of predictions with respect to the target intervals. The supported metrics are the **zero-one loss** and the **mean squared error**
+
+3. *mmit.model*: This class implements the inner workings of the tree models that learned by the MaxMarginIntervalTree class. The class RegressionTreeNode implements a tree node and is used recursively to construct trees. The TreeExporter class serves to export tree models in various formats, although the only format that is currently supported is TikZ/LaTex.
+
 TODO: describe the equivalent functions in the python module.
 
 TODO: describe the hyper-parameters of the tree model. (depth, cost-complexity pruning penalty, etc)
