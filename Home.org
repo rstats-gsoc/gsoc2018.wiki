@@ -33,7 +33,7 @@ Selected events from the [[https://developers.google.com/open-source/gsoc/timeli
 |   | Org applications      |
 |   | Student applications  |
 |  | Student coding period |
-|  Phase 1 evals         |
+|  | Phase 1 evals         |
 |          | Phase 2 evals         |
 |   | Final evals           |
 
