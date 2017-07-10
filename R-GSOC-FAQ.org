@@ -1,6 +1,6 @@
 ** Who can be a mentor?
 
-There are no formal qualifications necessary, but each GSOC mentor should be ready to spend some time advising their student on their R coding project. For a particular project, we normally require two mentors from different physical institutions (this helps to make sure that students still get mentorship, even if one of the two mentors drops out of GSOC). For each project there should be at least one mentor with: 
+Each GSOC mentor should be ready to spend some time advising their student on their R coding project. For a particular project, we normally require two mentors from different physical institutions (this helps to make sure that students still get mentorship, even if one of the two mentors drops out of GSOC). For each project there should be at least one mentor with: 
 
 - previous GSOC experience
 - R package development experience 
