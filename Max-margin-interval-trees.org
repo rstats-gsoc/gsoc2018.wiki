@@ -38,15 +38,14 @@ There are several linear models which can be trained on censored outputs.
 
 Implement the Max Margin Interval Tree model in the framework of partykit: mmit R package with
 - mmit() to train a tree model (for a given set of hyper-parameters).
-- cv.mmit() to train a tree model using K-fold cross-validation to select hyper-parameters.
+- cv.mmit() to train a tree model using K-fold cross-validation to select hyper-parameters and optionally, to perform minimum cost-complexity pruning, which uses cross-validation to select the best size for the tree.
 - mmif() for random forest.
-- boosting?
+- mmitboost() to learn an Adaboost regressor using MMIT estimators.
 - documentation and tests for each function.
 - dev on github with code quality assurance (code coverage and travis for testing).
 - vignette to explain typical package usage.
 
-TODO: Add something about exporting trees to tikz or plots.
-TODO: Add something about pruning.
+*TODO:* Add something about exporting trees to tikz or plots.
 
 *** Python module
 
@@ -54,24 +53,35 @@ The [[https://github.com/aldro61/mmit/][Python module]] is organized as follows:
 
 1. *mmit.core*: This submodule implements an interface (mmit.core.compute_optimal_costs) to the dynamic programming algorithm (solver) used to find the optimal split point for each feature. The C++ code for the solver is located in this directory.
 
-2. *mmit.learning*: This submodule implements the MaxMarginIntervalTree class that allows to learn decision trees and compute predictions. This class is compatible with the Scikit-Learn API (see [[http://scikit-learn.org/stable/developers/contributing.html#rolling-your-own-estimator][here]]). A tree can be learned using the /fit/ method and predictions can be computed using the /predict/ method. The tree learner uses multiple calls to the C++ solver to find best rules to split the tree node.
+2. *mmit.learning*: This submodule implements the MaxMarginIntervalTree class that allows to learn decision trees and compute predictions. This class is compatible with the Scikit-Learn API (see [[http://scikit-learn.org/stable/developers/contributing.html#rolling-your-own-estimator][here]]). A tree can be learned using the /fit/ method and predictions can be computed using the /predict/ method. The tree learner uses multiple calls to the C++ solver to find best rule to split a node at each step in the learning process.
 
 3. *mmit.metrics*: This submodule implements metrics used to measure the accuracy of predictions with respect to the target intervals. The supported metrics are the /zero-one loss/ and the /mean squared error/.
 
 4. *mmit.model*: This class implements the inner workings of the tree models that are learned by the MaxMarginIntervalTree class. The class RegressionTreeNode implements a tree node and is used recursively to construct trees. The TreeExporter class serves to export tree models in various formats. The only format that is currently supported is TikZ/LaTex.
 
-5. *mmit.model_selection*: The GridSearchCV class allows to train a MMIT using cross-validation to select the hyper-parameters (see below). Minimum cost-complexity pruning can also be used to choose the optimal size for the tree.
+5. *mmit.model_selection*: The GridSearchCV class allows to train a MMIT using cross-validation to select the hyper-parameters (see below). Optionally, minimum cost-complexity pruning can be used to choose the optimal size for the tree. In this case, cross-validation is used to select the right size for the tree.
 
-6. *mmit.pruning*: This submodule implements /minimum cost-complexity pruning/ (Breiman et al. 1984). Pruning is a regularization method that helps avoid overfitting.
+6. *mmit.pruning*: This submodule implements /minimum cost-complexity pruning/ (Breiman et al. 1984). This type of pruning is a regularization method that helps avoid overfitting when learning decision trees.
 
-7. Testing: Some unit tests are implemented under mmit.tests
+7. *mmit.tests*: Implements some unit tests.
 
-TODO: describe the equivalent functions in the python module.
-TODO: add refs
+The following functionality is not currently implemented in the Python module, but contributions are welcome:
+- Learning random forests of MMITs
+- Using MMITs as voters in a boosting algorithm, such as Adaboost
 
 *** Hyper-parameters
 
-TODO: describe the hyper-parameters of the tree model. (depth, cost-complexity pruning penalty, etc)
+The tree learner (MaxMarginIntervalTree) has some hyperparameters that we explain below. For more details, please refer to the MMIT paper.
+- margin: The margin parameter of the loss function. This is a real-valued number that is greater or equal to zero.
+- loss: The type of loss function used by the algorithm. Possible choices are "linear_hinge" for the linear hinge loss and "squared_hinge" for the squared hinge loss.
+- max_depth: The maximum depth of the tree. This is a positive integer.
+- min_samples_split: The minimum number of examples that must be in a node for it to be considered by the recursive partitioning algorithm. If there are too few examples, the node is not split and is a leaf in the final model. This is an integer with a value greater or equal to two.
+
+When pruning is used (i.e., GridSearchCV([...], pruning=True)), the max_depth and min_samples_split parameters can be set to very large values. The pruning will take care of selecting the right size for the tree using the cross-validation procedure described by Breiman et al. (1984).
+
+*** References
+
+Breiman, L., Friedman, J., Stone, C. J., & Olshen, R. A. (1984). Classification and regression trees. CRC press.
 
 ** Expected impact
 
