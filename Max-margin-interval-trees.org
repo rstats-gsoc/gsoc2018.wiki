@@ -52,8 +52,7 @@ TODO: Add something about pruning.
 
 The [[https://github.com/aldro61/mmit/][Python module]] is organized as follows:
 
-1. **mmit.core**: This submodule implements an interface (mmit.core.compute_optimal_costs) to the dynamic programming algorithm (solver)
-used to find the optimal split point for each feature. The C++ code for the solver is located in this directory.
+1. *mmit.core*: This submodule implements an interface (mmit.core.compute_optimal_costs) to the dynamic programming algorithm (solver) used to find the optimal split point for each feature. The C++ code for the solver is located in this directory.
 
 2. *mmit.learning*: This submodule implements the MaxMarginIntervalTree class that allows to learn decision trees and compute predictions. This class is compatible with the Scikit-Learn API (see [[http://scikit-learn.org/stable/developers/contributing.html#rolling-your-own-estimator][here]]). A tree can be learned using the /fit/ method and predictions can be computed using the /predict/ method. The tree learner uses multiple calls to the C++ solver to find best rules to split the tree node.
 
