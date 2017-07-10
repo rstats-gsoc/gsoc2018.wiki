@@ -52,15 +52,20 @@ TODO: Add something about pruning.
 
 The [[https://github.com/aldro61/mmit/][Python module]] is organized as follows:
 
-1. *mmit.learning*: This submodule implements the MaxMarginIntervalTree class that allows to learn decision trees and compute predictions. This class is compatible with the Scikit-Learn API (see here). A tree can be learned using the /fit/ method and predictions can be computed using the /predict/ method.
+1. **mmit.core**: This submodule implements an interface (mmit.core.compute_optimal_costs) to the dynamic programming algorithm (solver)
+used to find the optimal split point for each feature. The C++ code for the solver is located in this directory.
 
-2. *mmit.metrics*: This submodule implements metrics to measure the accuracy of predictions with respect to the target intervals. The supported metrics are the /zero-one loss/ and the /mean squared error/.
+2. *mmit.learning*: This submodule implements the MaxMarginIntervalTree class that allows to learn decision trees and compute predictions. This class is compatible with the Scikit-Learn API (see [[http://scikit-learn.org/stable/developers/contributing.html#rolling-your-own-estimator][here]]). A tree can be learned using the /fit/ method and predictions can be computed using the /predict/ method. The tree learner uses multiple calls to the C++ solver to find best rules to split the tree node.
 
-3. *mmit.model*: This class implements the inner workings of the tree models that learned by the MaxMarginIntervalTree class. The class RegressionTreeNode implements a tree node and is used recursively to construct trees. The TreeExporter class serves to export tree models in various formats, although the only format that is currently supported is TikZ/LaTex.
+3. *mmit.metrics*: This submodule implements metrics used to measure the accuracy of predictions with respect to the target intervals. The supported metrics are the /zero-one loss/ and the /mean squared error/.
 
-4. *mmit.model_selection*: The GridSearchCV class allows to train a MMIT using cross-validation to select the hyper-parameters (see below). Minimum cost-complexity pruning can also be used to choose the optimal size for the tree.
+4. *mmit.model*: This class implements the inner workings of the tree models that are learned by the MaxMarginIntervalTree class. The class RegressionTreeNode implements a tree node and is used recursively to construct trees. The TreeExporter class serves to export tree models in various formats. The only format that is currently supported is TikZ/LaTex.
 
-5. *mmit.pruning*: This submodule implements /minimum cost-complexity pruning/ (Breiman et al. 1984). Pruning was shown to help with avoiding overfitting.
+5. *mmit.model_selection*: The GridSearchCV class allows to train a MMIT using cross-validation to select the hyper-parameters (see below). Minimum cost-complexity pruning can also be used to choose the optimal size for the tree.
+
+6. *mmit.pruning*: This submodule implements /minimum cost-complexity pruning/ (Breiman et al. 1984). Pruning is a regularization method that helps avoid overfitting.
+
+7. Testing: Some unit tests are implemented under mmit.tests
 
 TODO: describe the equivalent functions in the python module.
 TODO: add refs
