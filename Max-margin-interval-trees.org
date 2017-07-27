@@ -18,7 +18,7 @@ wrappers to this solver in R and Python
 decision tree learner. However there is not yet an implementation of
 the decision tree learner in the R package. The goal of this project
 is to write an R package that implements the decision tree learner in
-R.
+R, using [[http://jmlr.org/papers/v16/hothorn15a.html][partykit]].
 
 ** Related work
 
