@@ -18,6 +18,8 @@ The [[https://cran.r-project.org/package=changepoint][changepoint]] package prov
 model, and cpt.var for for the normal heteroscedastic model, but does
 not provide a solver for the other models (e.g. Poisson).
 
+The [[https://cran.r-project.org/package=jointseg][jointseg]] package provides the =Fpsn= function which computes the normal homoscedastic model.
+
 ** Details of your coding project
 
 Get Segmentor3IsBack passing all CRAN checks on solaris/windows.
