@@ -10,7 +10,7 @@ survival analysis literature, this is regression with "left, right,
 and interval censored" output/response data.
 
 Max margin interval trees is a new nonlinear model for this problem
-(TODO: cite paper when published). A dynamic programming algorithm is
+(Drouin et al., 2017). A dynamic programming algorithm is
 used to find the optimal split point for each feature. The dynamic
 programming algorithm has been implemented in C++ and there are
 wrappers to this solver in R and Python
@@ -82,6 +82,8 @@ When pruning is used (i.e., GridSearchCV([...], pruning=True)), the max_depth an
 *** References
 
 Breiman, L., Friedman, J., Stone, C. J., & Olshen, R. A. (1984). Classification and regression trees. CRC press.
+
+Drouin, A., Hocking, T.D. & Laviolette, F. (2017). Maximum Margin Interval Trees. Proceedings of the 31st Conference on Neural Information Processing Systems (NIPS 2017), Long Beach, CA, USA. ([[https://papers.nips.cc/paper/7080-maximum-margin-interval-trees][link]])
 
 ** Expected impact
 
