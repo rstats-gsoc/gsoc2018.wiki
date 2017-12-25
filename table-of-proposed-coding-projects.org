@@ -19,7 +19,7 @@ Students, please look for a project that interests you in the table below. Befor
 | [[Segmentor3IsBack]]                  | need mentors   | A Cleynen, TD Hocking                      | C++                      |
 | [[data.table]]                        | need students  | A Srinivasan, M Dowle                      | C                        |
 | [[Meucci Project]]                    | need students  | [[https://github.com/erolbicero][E Biceroglu]], [[https://github.com/braverock][B Peterson]], [[https://github.com/ArdiaD][D Ardia]]           | C++, potentially jupyter |
-| [[Symbolic Computation in R]]         | need co-mentor | Isuru Fernando                             | C                        |
+| [[SymEngine.R: Symbolic Computation in R]]         | need co-mentor | Isuru Fernando                             | C                        |
 | [[PeakSegPipeline on CRAN]]           | need students  | TD Hocking                                 | C++                      |
 
 Project ideas have a 'Status' column which describes the current status of mentor and student interest. 
