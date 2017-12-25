@@ -5,7 +5,7 @@
 [[https://en.wikipedia.org/wiki/Computer_algebra_system][computer_algebra_system]] , which is a lack in R.
 It has wrappers in several other languages, namely C, Python, Ruby, Julia and Haskell.
 
-A prototype has been implemented at https://github.com/marlin-na/symengine.R
+A prototype has been implemented at [[https://github.com/marlin-na/symengine.R][https://github.com/marlin-na/symengine.R]]
 
 ** Related work
 
