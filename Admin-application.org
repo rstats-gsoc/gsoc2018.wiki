@@ -160,24 +160,20 @@ R has its own LaTeX-like documentation format, which is used to supply comprehen
 
 ** Application instructions
 
-1. look for a project that needs a student on
+- 1. look for a project that needs a student on
 https://github.com/rstats-gsoc/gsoc2018/wiki/table-of-proposed-coding-projects
-
-2. Each project should have "tests" students can complete to demonstrate
+- 2. Each project should have "tests" students can complete to demonstrate
 relevant skills. After completing at least one test, please post your
 test results to a github repo, and add a link to your test results on
 the wiki.
-
-3. Send an email to the mentors of the project. Include a link to your
+- 3. Send an email to the mentors of the project. Include a link to your
 test results, and explain why you are interested in the project.
-
-4. If the mentors judge that you are capable of the
+- 4. If the mentors judge that you are capable of the
 project, then they will respond and help you to write a proposal to
 submit to Google. It should include most of the details from the
 project proposal wiki page, and additionally a detailed timeline that
 explains your plan for writing code, documentation, and tests.
-
-5. Once your mentors have proof-read your proposal, submit it to google 
+- 5. Once your mentors have proof-read your proposal, submit it to google 
 https://summerofcode.withgoogle.com/
 
 ** Proposal tags
