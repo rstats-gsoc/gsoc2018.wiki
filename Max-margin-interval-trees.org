@@ -34,18 +34,6 @@ There are several linear models which can be trained on censored outputs.
 - [[https://github.com/tdhock/penaltyLearning][penaltyLearning::IntervalRegressionCV]] implements a solver for the
   squared hinge loss and L1 regularization.
 
-** Details of your coding project
-
-Implement the Max Margin Interval Tree model in the framework of partykit: mmit R package with
-- mmit() to train a tree model (for a given set of hyper-parameters).
-- cv.mmit() to train a tree model using K-fold cross-validation to select hyper-parameters and optionally, to perform minimum cost-complexity pruning, which uses cross-validation to select the best size for the tree.
-- mmif() for random forest.
-- mmitboost() to learn an Adaboost regressor using MMIT estimators.
-- documentation and tests for each function.
-- dev on github with code quality assurance (code coverage and travis for testing).
-- vignette to explain typical package usage.
-
-*TODO:* Add something about exporting trees to tikz or plots.
 
 *** Python module
 
@@ -68,6 +56,18 @@ The [[https://github.com/aldro61/mmit/][Python module]] is organized as follows:
 The following functionality is not currently implemented in the Python module, but contributions are welcome:
 - Learning random forests of MMITs
 - Using MMITs as voters in a boosting algorithm, such as Adaboost
+
+** Details of your coding project
+
+Implement the Max Margin Interval Tree model in the framework of partykit: mmit R package with
+- mmit() to train a tree model (for a given set of hyper-parameters).
+- cv.mmit() to train a tree model using K-fold cross-validation to select hyper-parameters and optionally, to perform minimum cost-complexity pruning, which uses cross-validation to select the best size for the tree.
+- mmif() for random forest.
+- mmitboost() to learn an Adaboost regressor using MMIT estimators.
+- documentation and tests for each function.
+- dev on github with code quality assurance (code coverage and travis for testing).
+- vignette to explain typical package usage.
+- Maybe a new tree visualization with plots of the leaves that are specifically designed for interval censored outputs.
 
 *** Hyper-parameters
 
@@ -109,12 +109,17 @@ of the tests below.
 ** Tests
 
 Students, please do one or more of the following tests before
-contacting the mentors above.
+contacting the mentors above. The best would be if you could 
+write comments on your code in an Rmd, and then post that to
+a github repo for us to read/review.
 
 - Easy: run some R code that shows you know how to train and test a
   decision tree model (rpart, partykit, etc). Bonus points if you can
   get trtf running for an interval regression problem,
   for example data(neuroblastomaProcessed, package="penaltyLearning").
+  Use 5-fold cross-validation to compare the learned decision tree models
+  to a trivial baseline (which ignores the features and just 
+  learns the most likely prediction based on the train labels and always predicts that).
 - Medium: Read the [[https://cran.r-project.org/web/packages/partykit/vignettes/partykit.pdf][partykit vignette]] to learn how to implement a new
   tree model using the partykit framework. Use it to re-implement a
   simple version of Breiman's CART algorithm (rpart R
