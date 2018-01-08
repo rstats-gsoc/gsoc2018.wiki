@@ -57,7 +57,17 @@ The following functionality is not currently implemented in the Python module, b
 - Learning random forests of MMITs
 - Using MMITs as voters in a boosting algorithm, such as Adaboost
 
-** Details of your coding project
+*** Hyper-parameters in python code
+
+The tree learner (MaxMarginIntervalTree) has some hyperparameters that we explain below. For more details, please refer to the MMIT paper.
+- margin: The margin parameter of the loss function. This is a real-valued number that is greater or equal to zero.
+- loss: The type of loss function used by the algorithm. Possible choices are "linear_hinge" for the linear hinge loss and "squared_hinge" for the squared hinge loss.
+- max_depth: The maximum depth of the tree. This is a positive integer.
+- min_samples_split: The minimum number of examples that must be in a node for it to be considered by the recursive partitioning algorithm. If there are too few examples, the node is not split and is a leaf in the final model. This is an integer with a value greater or equal to two.
+
+When pruning is used (i.e., GridSearchCV([...], pruning=True)), the max_depth and min_samples_split parameters can be set to very large values. The pruning will take care of selecting the right size for the tree using the cross-validation procedure described by Breiman et al. (1984).
+
+** Details of proposed GSOC project
 
 Implement the Max Margin Interval Tree model in the framework of partykit: mmit R package with
 - mmit() to train a tree model (for a given set of hyper-parameters).
@@ -69,15 +79,7 @@ Implement the Max Margin Interval Tree model in the framework of partykit: mmit 
 - vignette to explain typical package usage.
 - Maybe a new tree visualization with plots of the leaves that are specifically designed for interval censored outputs.
 
-*** Hyper-parameters
 
-The tree learner (MaxMarginIntervalTree) has some hyperparameters that we explain below. For more details, please refer to the MMIT paper.
-- margin: The margin parameter of the loss function. This is a real-valued number that is greater or equal to zero.
-- loss: The type of loss function used by the algorithm. Possible choices are "linear_hinge" for the linear hinge loss and "squared_hinge" for the squared hinge loss.
-- max_depth: The maximum depth of the tree. This is a positive integer.
-- min_samples_split: The minimum number of examples that must be in a node for it to be considered by the recursive partitioning algorithm. If there are too few examples, the node is not split and is a leaf in the final model. This is an integer with a value greater or equal to two.
-
-When pruning is used (i.e., GridSearchCV([...], pruning=True)), the max_depth and min_samples_split parameters can be set to very large values. The pruning will take care of selecting the right size for the tree using the cross-validation procedure described by Breiman et al. (1984).
 
 *** References
 
