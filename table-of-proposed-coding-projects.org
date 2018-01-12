@@ -18,7 +18,7 @@ Students, please look for a project that interests you in the table below. Befor
 | [[Max margin interval trees]]              | need students  | A Drouin, T Hothorn                        | C++                      |
 | [[microbenchmark]]                         | need mentors   |                                            |                          |
 | [[Segmentor3IsBack]]                       | need mentors   | A Cleynen, TD Hocking                      | C++                      |
-| [[data.table]]                             | need students  | A Srinivasan, M Dowle                      | C                        |
+| [[data.table]]                             | need students  |                      | C                        |
 | [[Meucci Project]]                         | need students  | [[https://github.com/erolbicero][E Biceroglu]], [[https://github.com/braverock][B Peterson]], [[https://github.com/ArdiaD][D Ardia]]           | C++, potentially jupyter |
 | [[SymEngine.R: Symbolic Computation in R]] | need co-mentor | Isuru Fernando                             | C                        |
 | [[PeakSegPipeline on CRAN]]                | need students  | TD Hocking                                 | C++                      |
