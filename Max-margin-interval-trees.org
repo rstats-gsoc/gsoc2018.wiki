@@ -137,4 +137,4 @@ a github repo for us to read/review.
 
 Students, please post a link to your test results here.
 
-Parismita Das [[https://github.com/parismita/gsoc-mmit-2018][github]]
+Parismita Das [[https://github.com/parismita/gsoc-mmit-2018][code]]|[[https://parismita.github.io/gsoc-mmit-doc/][documentation]]
