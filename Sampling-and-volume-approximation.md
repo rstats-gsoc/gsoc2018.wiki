@@ -1,13 +1,13 @@
-** Background
+## Background
 
 Volume computation is a fundamental problem in discrete and computational geometry with many applications in statistics, biology and economics.  
 
-** Related work
+## Related work
 
 The R package 'geometry' makes the qhull library (www.qhull.org)
 available in R. Qhull can compute volumes of convex polytopes but scales only to low dimensions (typically less than 10).
 
-** Details of your coding project
+## Details of your coding project
 
 The first implementation that scales to high (i.e. few hundred) dimensions is implemented in the C++ software package VolEsti (https://github.com/vissarion/volume_approximation). The package contains algorithms for volume approximation as well as uniform sampling for polytopes. 
 
@@ -27,22 +27,22 @@ The coding project could be divided in the following steps:
 
 6. Create an Rcpp package.
 
-** Expected impact
+## Expected impact
 
 A lot of users such as practicioners or researchers from a variety of scientific fields raging from biogeography to economics need a high level programming or scripting environment to test volume computation or sampling algorithms. 
 
-** Students
+## Students
 
 Students should have a solid background in C++, algorithms and linear algebra. Knowledge of computational geometry, optimization or statistical computing will be a plus.
 
-** Mentors
+## Mentors
 
 Students, please contact mentors below after completing at least one
 of the tests below.
 
 - [Vissarion Fisikopoulos](https://vissarion.github.io) <vissarion.fisikopoulos at gmail.com> is an expert in computational geometry and optimization, and has previous GSOC experience with Boost C++ libraries in 2016-2017.
 
-** Tests
+## Tests
 
 Students, please do one or more of the following tests before
 contacting the mentors above.
@@ -51,6 +51,6 @@ contacting the mentors above.
 - Medium: write a function that samples using the ball walk (see page 3 of https://www.cc.gatech.edu/~vempala/papers/survey.pdf). Modify VolEsti to compute volumes using your function. 
 - Hard: modify VolEsti to compute volumes of polytopes given by a set of vertices.
 
-** Solutions of tests
+## Solutions of tests
 
 Students, please post a link to your test results here.
