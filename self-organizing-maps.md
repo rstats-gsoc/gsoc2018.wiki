@@ -23,7 +23,7 @@ SOMbrero is frequently used for teaching purpose and research work about dissimi
 
 - Nathalie Villa-Vialaneix <nathalie.villa-vialaneix at inra.fr>
 
-** Tests
+## Tests
 
 - Easy: please complete the following three easy tests after having forked the [github repository of SOMbrero](https://github.com/tuxette/SOMbrero)]: 1/ create a rmarkdown document with an example of using SOMbrero to analyze the datasets `USArrests` and the contingency table of `HairEyeColor` for Males (training and analyses of results with plots); 2/ make a roxygen2 documentation for the function `initSOM`; 3/ create unit tests with testhat for the function `initSOM`.
 - Medium: use ggplot2 to re-write the current SOMbrero plots: `plot(m..., what="obs", type="hitmap")`, `plot(..., what="prototypes", type="color", var=1)`. Make a function and not simply a plot, which syntax is strictly equivalent to the current syntax of SOMbrero.
