@@ -28,14 +28,14 @@ See: [[table of proposed coding projects]]
 
 Selected events from the [[https://developers.google.com/open-source/gsoc/timeline][official timeline]]:
 
-| When            | What                  |
-|-----------------+-----------------------|
-|   | Org applications      |
-|   | Student applications  |
-|  | Student coding period |
-|  | Phase 1 evals         |
-|          | Phase 2 evals         |
-|   | Final evals           |
+| When   | What                  |
+|--------+-----------------------|
+| 23 Jan | Org applications      |
+| 27 Mar | Student applications  |
+| 14 May | Student coding period |
+| 15 Jun | Phase 1 evals         |
+| 13 Jul | Phase 2 evals         |
+| 14 Aug | Final evals           |
 
 ** Previous GSOC ideas and projects 
 
