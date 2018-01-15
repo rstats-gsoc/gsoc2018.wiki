@@ -19,7 +19,7 @@ The project coding will consist of:
 
 SOMbrero is frequently used for teaching purpose and research work about dissimilarity data. This project will greatly improve the interpretability of the results with state-of-the-art outputs and its scalability (larger datasets).
 
-** Mentors
+## Mentors
 
 - Nathalie Villa-Vialaneix <nathalie.villa-vialaneix at inra.fr>
 
@@ -29,6 +29,6 @@ SOMbrero is frequently used for teaching purpose and research work about dissimi
 - Medium: use ggplot2 to re-write the current SOMbrero plots: `plot(m..., what="obs", type="hitmap")`, `plot(..., what="prototypes", type="color", var=1)`. Make a function and not simply a plot, which syntax is strictly equivalent to the current syntax of SOMbrero.
 - Hard: re-write the current predict function for the case "numerical" with C++ computation and Rcpp. Use microbenchmark on your work to compare the computational time of your solution with the current computational time required by SOMbrero (describe your analysis in an rmarkdown report).
 
-** Solutions of tests
+## Solutions of tests
 
 Students, please post a link to your test results here.
