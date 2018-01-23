@@ -17,7 +17,7 @@ The coding project could be divided in the following steps:
 
 1. Understand the code structure and design of VolEsti.
 
-2. Re-evaluate the dependency from some libraries. For example VolEsti depends on Eigen () and CGAL (https://www.cgal.org). For the first there is an Rcpp library while for the second there is no, hence some parts of code should be rewritten to exclude support from CGAL.
+2. Re-evaluate the dependency from some libraries. For example VolEsti depends on Eigen (eigen.tuxfamily.org) and CGAL (https://www.cgal.org). For the first there is an Rcpp library while for the second there is no, hence some parts of code should be rewritten to exclude support from CGAL.
 
 3. Itegrate with or use the functionality of other related R packages. For example, packages that implement random walks for convex bodies such as https://cran.r-project.org/web/packages/walkr and packages that solve linear programs such as https://cran.r-project.org/web/packages/lpSolve
 
