@@ -23,26 +23,6 @@ outstanding [[https://github.com/Rdatatable/data.table/issues][issues]]. TODO ad
 TODO: describe how this project will help data.table and the larger R
 community.
 
-** Mentors
+** Mentors/tests
 
-- Arun Srinivasan <arunkumar.sriniv@gmail.com> is a co-author of the
-  data.table package.
-- TODO: Need a second co-mentor. Matt Dowle or one of the author
-  contributors to data.table?
-
-** Tests
-
-TODO: Several tests that potential students can do to demonstrate
-their capabilities for this particular project.  Ask some hard
-questions that will give you insight about how the students write code
-to solve problems. You'll see that the harder the questions that you
-ask, the easier it will be for you to choose between the students that
-apply for your project!  Please modify the suggestions below to make
-them specific for your project.
-- Easy: something that any useR should be able to do, e.g. download some existing package listed in the Related Work, and run it on some example data.
-- Medium: something a bit more complicated. You can encourage students to write a script or some functions that show their R coding abilities.
-- Hard: Can the student write a package with Rd files, tests, and vigettes? If your package interfaces with non-R code, can the student write in that other language?
-
-** Solutions of tests
-
-Students, please post a link to your test results here.
+- Toby Dylan Hocking <toby.hocking@r-project.org> is a user of data.table, and can be a mentor, but there needs to be two mentors. So any potential students would need to find a second co-mentor who is familiar with the data.table internals. Arun Srinivasan, co-author of data.table, does not have enough time to mentor for GSOC2018. To find a co-mentor I would suggest finding an outstanding data.table issue, and then submit a Pull Request (PR) which fixes the issue, in order to prove that you have the skills needed to contribute to data.table. After your PR is merged, ask the person who merged it if they can mentor you in GSOC.

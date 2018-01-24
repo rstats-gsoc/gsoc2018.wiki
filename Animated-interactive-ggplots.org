@@ -114,7 +114,7 @@ blocks examples]].
 ** Mentors
 
 Please get in touch with [[https://github.com/tdhock][Toby Dylan Hocking]] <tdhock5@gmail.com> and
-[[https://github.com/faizan-khan-iit][Faizan Khan]] <TODO> after completing at least one of the tests below.
+[[https://github.com/faizan-khan-iit][Faizan Khan]] <faizan.khan.iitbhu@gmail.com> after completing at least one of the tests below.
 
 ** Tests
 

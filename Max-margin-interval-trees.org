@@ -24,9 +24,7 @@ R, using [[http://jmlr.org/papers/v16/hothorn15a.html][partykit]].
 
 The transformation forest model of Hothorn and Zeileis implements a
 decision tree model which can be trained on censored outputs
-([[https://arxiv.org/abs/1701.02110]]). The [[https://r-forge.r-project.org/R/?group_id=1322][trtf]] package on R-Forge implements this nonlinear model.
-
-TODO: list of packages that extend partykit. (will be useful for the student to study examples of how to extend partykit)
+([[https://arxiv.org/abs/1701.02110]]). The [[http://CRAN.R-project.org/package=trtf][trtf]] package on CRAN implements this nonlinear model. In a similar fashion, package [[http://CRAN.R-project.org/package=LTRCtrees][LTRCtree]] (Survival Trees to Fit Left-Truncated and Right-Censored and Interval-Censored Survival Data) allow to deal with these type of responses. This package builds on infrastructure from [[http://CRAN.R-project.org/package=partykit][partykit]] and can be studied as an example of how to use and extend [[http://CRAN.R-project.org/package=partykit][partykit]].
 
 There are several linear models which can be trained on censored outputs.
 - [[https://github.com/anujkhare/iregnet][iregnet]] implements elastic net regularized Accelerated Failure Time
@@ -34,18 +32,6 @@ There are several linear models which can be trained on censored outputs.
 - [[https://github.com/tdhock/penaltyLearning][penaltyLearning::IntervalRegressionCV]] implements a solver for the
   squared hinge loss and L1 regularization.
 
-** Details of your coding project
-
-Implement the Max Margin Interval Tree model in the framework of partykit: mmit R package with
-- mmit() to train a tree model (for a given set of hyper-parameters).
-- cv.mmit() to train a tree model using K-fold cross-validation to select hyper-parameters and optionally, to perform minimum cost-complexity pruning, which uses cross-validation to select the best size for the tree.
-- mmif() for random forest.
-- mmitboost() to learn an Adaboost regressor using MMIT estimators.
-- documentation and tests for each function.
-- dev on github with code quality assurance (code coverage and travis for testing).
-- vignette to explain typical package usage.
-
-*TODO:* Add something about exporting trees to tikz or plots.
 
 *** Python module
 
@@ -69,7 +55,7 @@ The following functionality is not currently implemented in the Python module, b
 - Learning random forests of MMITs
 - Using MMITs as voters in a boosting algorithm, such as Adaboost
 
-*** Hyper-parameters
+*** Hyper-parameters in python code
 
 The tree learner (MaxMarginIntervalTree) has some hyperparameters that we explain below. For more details, please refer to the MMIT paper.
 - margin: The margin parameter of the loss function. This is a real-valued number that is greater or equal to zero.
@@ -78,6 +64,20 @@ The tree learner (MaxMarginIntervalTree) has some hyperparameters that we explai
 - min_samples_split: The minimum number of examples that must be in a node for it to be considered by the recursive partitioning algorithm. If there are too few examples, the node is not split and is a leaf in the final model. This is an integer with a value greater or equal to two.
 
 When pruning is used (i.e., GridSearchCV([...], pruning=True)), the max_depth and min_samples_split parameters can be set to very large values. The pruning will take care of selecting the right size for the tree using the cross-validation procedure described by Breiman et al. (1984).
+
+** Details of proposed GSOC project
+
+Implement the Max Margin Interval Tree model in the framework of partykit: mmit R package with
+- mmit() to train a tree model (for a given set of hyper-parameters).
+- cv.mmit() to train a tree model using K-fold cross-validation to select hyper-parameters and optionally, to perform minimum cost-complexity pruning, which uses cross-validation to select the best size for the tree.
+- mmif() for random forest.
+- mmitboost() to learn an Adaboost regressor using MMIT estimators.
+- documentation and tests for each function.
+- dev on github with code quality assurance (code coverage and travis for testing).
+- vignette to explain typical package usage.
+- Maybe a new tree visualization with plots of the leaves that are specifically designed for interval censored outputs.
+
+
 
 *** References
 
@@ -109,12 +109,17 @@ of the tests below.
 ** Tests
 
 Students, please do one or more of the following tests before
-contacting the mentors above.
+contacting the mentors above. The best would be if you could 
+write comments on your code in an Rmd, and then post that to
+a github repo for us to read/review.
 
 - Easy: run some R code that shows you know how to train and test a
   decision tree model (rpart, partykit, etc). Bonus points if you can
   get trtf running for an interval regression problem,
   for example data(neuroblastomaProcessed, package="penaltyLearning").
+  Use 5-fold cross-validation to compare the learned decision tree models
+  to a trivial baseline (which ignores the features and just 
+  learns the most likely prediction based on the train labels and always predicts that).
 - Medium: Read the [[https://cran.r-project.org/web/packages/partykit/vignettes/partykit.pdf][partykit vignette]] to learn how to implement a new
   tree model using the partykit framework. Use it to re-implement a
   simple version of Breiman's CART algorithm (rpart R
@@ -132,4 +137,4 @@ contacting the mentors above.
 
 Students, please post a link to your test results here.
 
-Parismita Das [[https://github.com/parismita/gsoc-mmit-2018][github]]
+Parismita Das [[https://github.com/parismita/gsoc-mmit-2018][code]] | [[https://parismita.github.io/gsoc-mmit-doc/][documentation]]
