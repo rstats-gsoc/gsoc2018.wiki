@@ -9,7 +9,37 @@ ready for a CRAN submission.
 
 ** Related work
 
-TODO list related PeakSeg packages and BioC pkgs.
+There are several packages for ChIP-seq data analysis on BioC, such as
+chipseq, mosaics, and ChIPseeker ([[https://bioconductor.org/packages/release/BiocViews.html#___ChIPSeq][full list here]]). These packages are
+based on unsupervised statistical models, whereas PeakSegPipeline is
+based on supervised machine learning.
+
+The other PeakSeg packages include
+- [[https://cran.r-project.org/package=PeakSegDP][PeakSegDP]]: R package with C code implementing a O(K N^2) time
+  heuristic algorithm for up-down constrained changepoint detection in
+  a single sample (K segments, N data points). This package is not
+  used by PeakSegPipeline.
+- [[https://cran.r-project.org/package=PeakSegOptimal][PeakSegOptimal]]: R package with C++ code implementing a O(N log N)
+  time optimal algorithm for up-down constrained changepoint detection
+  in a single sample. This package is not used by PeakSegPipeline,
+  because PeakSegOptimal::PeakSegFPOP uses O(N log N) memory, which
+  would cause memory swapping for large genomic data sets. Instead,
+  PeakSegPipeline::PeakSegFPOP_disk provides an O(N log N) time, O(log
+  N) memory, O(N log N) disk algorithm for computing the same model,
+  which is suitable for very large genomic data sets (its reduced
+  memory requirements mean that it will not swap).
+- [[https://cran.r-project.org/package=PeakSegJoint][PeakSegJoint]]: R package with C code implementing a O(N S log S) time
+  heuristic algorithm for finding the most likely common single peak
+  in a genomic region in S samples (with N data points per
+  sample). This package is used by PeakSegPipeline to predict which
+  samples are up or down in each genomic region.
+- [[https://cran.r-project.org/package=PeakError][PeakError]]: R package with C code that computes the number of
+  incorrect labels for a given peak model and labeled data set. This
+  package is used by PeakSegPipeline to compute the target interval of
+  penalty values which results in minimal number of incorrect
+  labels. The target interval is the output in the supervised learning
+  problem, which aims to learn a function that predicts a penalty (and
+  thus the number of peaks) for each sample or genomic region.
 
 ** Coding project: PeakSegPipeline on CRAN
 
