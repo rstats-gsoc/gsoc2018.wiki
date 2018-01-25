@@ -62,7 +62,8 @@ and installed easily from CRAN.
 ** Mentors
 
 Please get in touch with [[https://github.com/tdhock][Toby Dylan Hocking]]
-<toby.hocking@r-project.org>  
+<toby.hocking@r-project.org> and [[https://github.com/guillemr][Guillem Rigaill]]
+<guillem.rigaill@inra.fr> 
 after completing at least one of the tests
 below.
 
