@@ -13,17 +13,21 @@ RcppSMC is an attempt to leverage the power of RcppSMC and smctc to combine the 
 
 There is considerable flexibility. The intention is that the project will begin with familiarization with SMC and RcppSMC, before the student goes on to complete some simple tasks to gain confidence and experience with the existing software before moving on to produce substantial enhancements and extensions to the existing skeleton.
 
-Some more concrete items:
+Some more concrete items are listed below. It's **not** the case that a project will necessarily address all of these issues and it is not an exhaustive list, simply an indication of the type of development that might be involved. The particular direction of the project will depend on the interests and skills of the student.
+
+Some examples:
 
 *   investigate further vectorizing algorithm internals
 
-*   develop plugin support for RcppSMC to streamline its use through R
+*   further develop plugin support for RcppSMC to streamline its use through R
 
 *   modify underlying C++ code to allow  _ancestral lines_ to be tracked (that is, to keep track of the indices selected in resampling to allow the genealogy associated with the particle filter to be tracked). Aside from being of indepent interest, this information is required to allow certain advanced SMC algorithms to be implemented -- the [particle Gibbs algorithm](http://www.stats.ox.ac.uk/~doucet/Fandrieu_doucet_holenstein_PMCMC.pdf) for example.
 
 * provide additional template support for _conditional_ sequential Monte Carlo algorithms as a necessary step towards supporting those inferential schemes which make use of them
 
-* provide exemplar particle Gibbs and iterated conditional SMC smoothing algorithms
+* include support for [backward/ancestor sampling](user.it.uu.se/~thosc112/pubpdf/lindstens2013-2.pdf) and the [particle smoothing algorithms](https://link.springer.com/article/10.1007/s10463-009-0236-2) by making use of theses ancestor indices and conditional SMC algorithms
+
+* provide exemplar particle Gibbs and iterated [conditional SMC smoothing algorithms](https://www.sciencedirect.com/science/article/pii/S2405896315028815)
 
 ## Expected impact 
 
@@ -36,7 +40,7 @@ A successful project will lead to a more stable, more feature complete package a
 
 ## Tests 
 - Easy: install RcppSMC from CRAN and apply one or more of the example samplers to your own data set.
-- Medium: implement an SMC algorithm of your choice using the RcppSMC algorithm. Turn your code into an R package that passes the R CMD check --as-cran test.
+- Medium: implement an SMC algorithm of your choice using the RcppSMC algorithm. Turn your code into an R package that passes the `R CMD check --as-cran` test.
 - Hard: fork the RcppSMC repository; address one of the [outstanding simple issues](https://github.com/rcppsmc/rcppsmc/issues/31) and submit a pull request containing your solution.
 
 ## Solutions of tests
