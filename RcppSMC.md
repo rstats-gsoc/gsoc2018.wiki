@@ -7,7 +7,7 @@ There is a perception that such methods are difficult to implement and good soft
 ## Related work 
 The majority of software support for such methods is in the form of libraries for lower-level languages ([smctc](http://www2.warwick.ac.uk/fac/sci/statistics/staff/academic-research/johansen/smctc/),[vsmc](https://github.com/zhouyan/vSMC)) or standalone programs ([libBI](http://libbi.org/getting-started.html),[biips](https://biips.github.io/)).
 
-RcppSMC is an attempt to leverage the power of RcppSMC and smctc to combine the flexible, friendly interface of R with the speed and power of C++ in this context.
+RcppSMC is an attempt to leverage the power of [Rcpp](http://dirk.eddelbuettel.com/code/rcpp.html) and [smctc](http://www2.warwick.ac.uk/fac/sci/statistics/staff/academic-research/johansen/smctc/) to combine the flexible, friendly interface of R with the speed and power of C++ in this context.
 
 ## Details of your coding project
 
@@ -35,8 +35,8 @@ A successful project will lead to a more stable, more feature complete package a
 
 ## Mentors 
 
-[Dirk Eddelbuettel](http://http://dirk.eddelbuettel.com/) and 
-[Adam Johansen](http://go.warwick.ac.uk/amjohansen/)
+[Adam Johansen](http://go.warwick.ac.uk/amjohansen/) and 
+[Dirk Eddelbuettel](http://http://dirk.eddelbuettel.com/) 
 
 ## Tests 
 - Easy: install RcppSMC from CRAN and apply one or more of the example samplers to your own data set.
