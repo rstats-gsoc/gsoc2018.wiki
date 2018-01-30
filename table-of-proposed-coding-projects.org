@@ -26,6 +26,8 @@ Students, please look for a project that interests you in the table below. Befor
 | [[Sampling-and-volume-approximation]]      | need co-mentor | Vissarion Fisikopoulos                     | C++                      |
 | [[SAGA sparse linear models]]              | need co-mentor | TD Hocking                                 |                          |
 | [[RcppSMC]]              | need students  | Adam Johansen, Dirk Eddelbuettel                        | C++                      |
+| [[Extending-'rvw'-and-reintegrating-vowpal-wabbit]] | needs students | Dirk Eddelbuettel, James Balamuta | C++
+|
 
 Project ideas have a 'Status' column which describes the current status of mentor and student interest. 
 Project ideas where no student has yet contacted mentors should be listed as 'needs students'.  Project ideas where one or more potential students are communicating with mentors should have a status of 'potential student' or 'two[three,etc] potential students. You can still communicate your interest to mentors to apply to projects with status "potential student" -- that implies that there is another student who has already shown some capability for that project (see below for more details on how we evaluate applications). Projects that need to identify another mentor (e.g. to find a mentor with a specific skill, or from a different institution) should be marked with a status of 'need mentor' and the idea page should provide details in the 'Mentors' section.
