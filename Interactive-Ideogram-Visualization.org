@@ -53,7 +53,7 @@ Provide an improved interface as a R package to the Ideogram.js, which should:
 5. With proper documentation and a vignette, as well as unit tests.
 
 If time allows, we can also try to build a tool integrating the functionality of
-Ideogram.js and TnT. It can accomplished either under the shiny framework as described
+Ideogram.js and TnT. It can be accomplished either under the shiny framework as described
 in background, or by building a new R interface to javascript code that links the two
 libraries. The first approach would be easier and more generalized.
 
