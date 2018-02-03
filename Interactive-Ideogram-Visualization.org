@@ -72,7 +72,7 @@ of the tests below.
 Possible mentors:
 
 - Jialin Ma <ma95.jl@gmail.com> wrote the TnT package in GSoC 2017.
-- Eric Weitz is the author of ideogram.js
+- Eric Weitz <eric.m.weitz@gmail.com> is the author of ideogram.js
 - Freeman S. Wang implemented the prototype of R interface.
 
 
