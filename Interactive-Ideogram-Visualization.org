@@ -4,7 +4,7 @@ Interactive Ideogram Visualization
 
 ** Background
 
-This project aims to provide a R interface to [[https://github.com/eweitz/ideogram/][ideogram.js]], integrate it with
+This project aims to provide a R interface to [[https://github.com/eweitz/ideogram/][Ideogram.js]], integrate it with
 bioconductor infrastructures and possibly provide an interactive whole-genome
 exploring tool combining with other visualization components.
 
@@ -15,12 +15,12 @@ ideogram as a track). Since all these packages are based on R's graphics system
 and none of them offer the ability to interactively explore the genome (e.g.
 with other visualization components).
 
-[[https://github.com/eweitz/ideogram/][ideogram.js]] is a javascript library for chromosome visualization. It can be used
+[[https://github.com/eweitz/ideogram/][Ideogram.js]] is a javascript library for chromosome visualization. It can be used
 for interactive visualization of chromosomes of different species, showing
 cytobands, showing annotations along the chromosomes, showing position mapping
 (e.g. homology) between different chromosomes, etc. See the [[https://eweitz.github.io/ideogram/][live examples]].
 
-There is already a simple R interface to the ideogram.js library at
+There is already a simple R interface to the Ideogram.js library at
 [[https://github.com/eweitz/ideogram/tree/master/examples/r][wangtulao/ideogRam]] as a proof of concept. The main purpose of this project is to
 improve this interface and integrate it with bioconductor infrastructures (e.g.
 to support S4 classes like GRanges as annotation data).
@@ -43,8 +43,8 @@ including [[https://www.bioconductor.org/packages/release/bioc/html/IdeoViz.html
 
 ** Details of your coding project
 
-Provide an improved interface as a R package to the ideogram.js, which should:
-1. Wrapping most of the options in [[https://github.com/eweitz/ideogram/blob/master/api.md][ideogram api]] in a user-friendly manner.
+Provide an improved interface as a R package to the Ideogram.js, which should:
+1. Wrapping most of the options in [[https://github.com/eweitz/ideogram/blob/master/api.md][Ideogram api]] in a user-friendly manner.
 2. Perform checking of the inputs to prevent any error going into the javascript side.
 3. Support supplying annotation data with classes defined in bioconductor packages
    (e.g. GRanges).
@@ -53,7 +53,7 @@ Provide an improved interface as a R package to the ideogram.js, which should:
 5. With proper documentation and a vignette, as well as unit tests.
 
 If time allows, we can also try to build a tool integrating the functionality of
-ideogram.js and TnT. It can accomplished either under the shiny framework as described
+Ideogram.js and TnT. It can accomplished either under the shiny framework as described
 in background, or by building a new R interface to javascript code that links the two
 libraries. The first approach would be easier and more generalized.
 
@@ -72,7 +72,7 @@ of the tests below.
 Possible mentors:
 
 - Jialin Ma <ma95.jl@gmail.com> wrote the TnT package in GSoC 2017.
-- Eric Weitz <eric.m.weitz@gmail.com> is the author of ideogram.js
+- Eric Weitz <eric.m.weitz@gmail.com> is the author of Ideogram.js
 - Freeman S. Wang implemented the prototype of R interface.
 
 
@@ -84,7 +84,7 @@ contacting the mentors above.
 1. Try to use different R packages (IdeoViz, karyoploteR, etc.) to produce static
    visualizations of chromosomes. Explore their options and usages.
    
-2. Try to reproduce one or more [[https://eweitz.github.io/ideogram/][examples]] of ideogram.js using javascript, and then
+2. Try to reproduce one or more [[https://eweitz.github.io/ideogram/][examples]] of Ideogram.js using javascript, and then
    using the [[https://github.com/wangtulao/ideogRam][ideogRam]] R package.
 
 3. Try to follow the [[http://www.htmlwidgets.org/develop_intro.html][vignette]] of htmlwidgets or [[https://github.com/FrissAnalytics/shinyJsTutorials][this tutorial]] to create a simple
