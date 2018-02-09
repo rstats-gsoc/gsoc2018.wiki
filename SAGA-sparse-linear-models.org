@@ -51,7 +51,7 @@ contacting the mentors above.
   columns. Compute timings using microbenchmark::microbenchmark and plot timings versus number of rows and columns -- which is
   faster? Which is more accurate, in terms of objective function
   values? (the objective function is the logistic loss + L1 penalty, smaller is better)
-- Hard: write an R package with a simple C++ function that computes the L1-regularized logistic regression objective function, using either the classic .C interface, or the new Rcpp interface. Also write an R function that computes the same thing. Use testthat::expect_equal to write a test that shows your C++ code and R code compute the same thing.
+- Hard: write an R package with a simple C++ function that computes the L1-regularized logistic regression objective function, using either the classic .C interface, or the new Rcpp interface. Also write a vectorized R function that computes the same thing. Use testthat::expect_equal to write a test that shows your C++ code and R code compute the same thing.
 
 ** Solutions of tests
 
