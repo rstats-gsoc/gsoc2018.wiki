@@ -25,7 +25,7 @@ Students, please contact mentors below after completing at least one
 of the tests below.
 
 - Jun Yan <jun.yan@uconn.edu> is an author of R packages geepack, copula, and some more.
-- Someone Else has previous GSOC experience with ??? in ???.
+- Yixuan Qiu <yixuanq@gmail.com> attended GSOC twice. He is the author of R packages showtext, RSpectra, recosystem, prettydoc, among others.
 
 ## Tests
 
