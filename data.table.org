@@ -26,3 +26,5 @@ community.
 ** Mentors/tests
 
 - Toby Dylan Hocking <toby.hocking@r-project.org> is a user of data.table, and can be a mentor, but there needs to be two mentors. So any potential students would need to find a second co-mentor who is familiar with the data.table internals. Arun Srinivasan, co-author of data.table, does not have enough time to mentor for GSOC2018. To find a co-mentor I would suggest finding an outstanding data.table issue, and then submit a Pull Request (PR) which fixes the issue, in order to prove that you have the skills needed to contribute to data.table. After your PR is merged, ask the person who merged it if they can mentor you in GSOC.
+
+NOTE: Has Matt Dowle or anyone else with data.table commit access agreed to mentor this project?  Without commitment from a data.table committer to review PR's, provide feedback, and push changes, I don't see how this project works. - BGP
