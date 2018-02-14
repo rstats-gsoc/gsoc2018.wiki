@@ -46,11 +46,11 @@ The matrix system offered by SymEngine is also valuable for statistical computin
 
 ** Mentors
 
-This project idea is proposed by Jialin Ma <ma95.jl@gmail.com>.
-Isuru Fernando <isuruf@gmail.com> is willing to mentor on the symengine side.
-If you are interested in serving as an additional mentor please check out the
-current [[https://github.com/marlin-na/symengine.R][prototype]] and contact us.
-
+Possible mentors:
+- Jialin Ma <ma95.jl@gmail.com> proposed the project idea and implemented the prototype.
+- Isuru Fernando <isuruf@gmail.com> is one of the authors of symengine.
+- Hans W Borchers <hwborchers@gmail.com>, author of R package "pracma" and "numbers",
+  mentor of previous R-GSoC projects including "RMaxima" in 2012.
 
 ** Tests
 
