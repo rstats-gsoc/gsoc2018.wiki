@@ -21,7 +21,7 @@ Students, please look for a project that interests you in the table below. Befor
 | [[Segmentor3IsBack]]                                | need mentors   | A Cleynen, TD Hocking                      | C++                      |
 | [[data.table]]                                      | need mentors   |                                            | C                        |
 | [[Meucci Project]]                                  | need students  | [[https://github.com/erolbicero][E Biceroglu]], [[https://github.com/braverock][B Peterson]], [[https://github.com/ArdiaD][D Ardia]]           | C++, potentially jupyter |
-| [[SymEngine.R: Symbolic Computation in R]]          | need co-mentor | Isuru Fernando                             | C                        |
+| [[SymEngine.R: Symbolic Computation in R]]          | need co-mentor | Jialin Ma, Isuru Fernando,  Hans W Borchers                             | C                        |
 | [[PeakSegPipeline on CRAN]]                         | need students  | TD Hocking, G Rigaill                      | C++                      |
 | [[self-organizing-maps]]                            | need students  | Nathalie Villa-Vialaneix                   | C++                      |
 | [[Sampling-and-volume-approximation]]               | need co-mentor | Vissarion Fisikopoulos                     | C++                      |
