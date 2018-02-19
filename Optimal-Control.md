@@ -42,9 +42,13 @@ Mentors are needed
 
 ## References
 [1] https://en.wikipedia.org/wiki/Optimal_control
+
 [2] https://www.ru.ac.za/media/rhodesuniversity/content/mathematics/documents/thirdyear/linearcontrol/AM32LC5%20Optimal%20Ctrl.pdf
+
 [3] http://www.scholarpedia.org/article/Optimal_control#Computational_optimal_control:_B-727_maximum_altitude_climbing_turn_manoeuvre
+
 [4] http://people.stfx.ca/tleo/advmacrolec3.pdf
+
 [5] https://lectures.quantecon.org/py/lqcontrol.html
 
 ## Tests
