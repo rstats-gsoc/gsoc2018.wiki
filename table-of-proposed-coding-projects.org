@@ -9,6 +9,7 @@ Students, please look for a project that interests you in the table below. Befor
 | [[GPU data frame]]                                  | need mentors   |                                            | yes                      |
 | [[SPArse Modeling Sofware]]                         | need mentors   |                                            | C++                      |
 | [[Multi-task learning]]                             | need mentors   |                                            | C++                      |
+| [[Optimal Control]]                                  | need mentors   |                                            |                      |
 | [[Caffe deep neural networks]]                      | need mentors   |                                            | C++                      |
 | [[Animated interactive ggplots]]                    | need students  | TD Hocking, F Khan                         | JavaScript               |
 | [[Complex space time]]                              | need students  | Laura Sangalli, Luca Formaggia, Eardi Lila | R, C++                   |
