@@ -52,3 +52,17 @@ Mentors are needed
 [5] https://lectures.quantecon.org/py/lqcontrol.html
 
 ## Tests
+
+Minimun Fuel Problem in Discrete-time
+
+R script for the minimum-fuel problem from the StackOverFlow Question using CVXPY (https://stackoverflow.com/questions/39934207/minimum-fuel-control-with-cvxpy): 
+
+The problem is to a control input (u) sequence between 0 and 1 that drives the dynamic system described by:
+
+dy/dx = Ax + Bu
+
+from an arbitrary state `x0` to the origin, `xf` in a fixed time.
+
+Solution: https://github.com/benubah/control-gsoc-test/blob/master/gsoc2018test.R
+
+
