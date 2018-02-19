@@ -55,7 +55,9 @@ Mentors are needed
 
 Minimun Fuel Problem of Double Integrator System in Discrete-time
 
-R script for the minimum-fuel problem from the StackOverFlow Question using CVXPY (https://stackoverflow.com/questions/39934207/minimum-fuel-control-with-cvxpy): 
+See page 22 of https://ocw.mit.edu/courses/aeronautics-and-astronautics/16-323-principles-of-optimal-control-spring-2008/lecture-notes/lec9.pdf
+
+R program for the minimum-fuel problem from the StackOverFlow Question using CVXPY (https://stackoverflow.com/questions/39934207/minimum-fuel-control-with-cvxpy): 
 
 The problem is to a control input (u) sequence between 0 and 1 that drives the dynamic system described by:
 
@@ -63,7 +65,6 @@ dy/dx = Ax + Bu
 
 from an arbitrary state `x0` to the origin, `xf` in a fixed time.
 
-See page 22 of https://ocw.mit.edu/courses/aeronautics-and-astronautics/16-323-principles-of-optimal-control-spring-2008/lecture-notes/lec9.pdf
 
 Solution: https://github.com/benubah/control-gsoc-test/blob/master/gsoc2018test.R
 
