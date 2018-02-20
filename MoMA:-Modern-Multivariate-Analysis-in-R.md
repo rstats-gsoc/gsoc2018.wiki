@@ -126,8 +126,12 @@ but does not implement the full `MoMA` algorithm.
     loosely based on Section 6 of [21] and one describing the implementation details
     of the package.
     
-Future development (not in scope) may incorporate the Generalized PCA
-algorithm, with natural extensions to PLS and CCA [41], as well as multi-way CCA.
+Future development (not in scope for GSoC-2018) may incorporate the Generalized
+PCA algorithm, with natural extensions to PLS and CCA [41], Multi-Way CCA, 
+missing value support (including imputation), or more general loss functions 
+such as those described in [43]. Tensor (higher-order array) support is of
+interest to the mentors, but would require more comprehensive support for
+higher-order arrays in `Armadillo` or `Eigen`. 
 
 ## Expected Impact
 
@@ -379,3 +383,7 @@ Journal of the American Statistical Association 109(505), p.145-159, 2014.
 
 [42] G.I. Allen, M. Weylandt. "`MoMA`: A General Algorithm for Modern Multivariate
 Analysis." (*In Preparation*)
+
+[43] M. Udell, C. Horn, R. Zadeh S. Boyd. "Generalized Low Rank Models."
+Foundations and Trends in Machine Learning 9(1), p.1-118, 2016. 
+<https://doi.org/10.1561/2200000055>
