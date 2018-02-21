@@ -59,7 +59,7 @@ See page 22 of https://ocw.mit.edu/courses/aeronautics-and-astronautics/16-323-p
 
 Rewrite this program for the minimum-fuel problem from the StackOverFlow Question using CVXPY (https://stackoverflow.com/questions/39934207/minimum-fuel-control-with-cvxpy) in R. 
 
-The problem is to a control input (u) sequence between 0 and 1 that drives the dynamic system described by:
+The problem is to find a control input (u) sequence between 0 and 1 that drives the dynamic system described by:
 
 dy/dx = Ax + Bu
 
