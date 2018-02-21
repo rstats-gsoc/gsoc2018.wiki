@@ -21,7 +21,7 @@ Optimal Control has a wide range of applications in engineering,  life sciences,
 CVXR is an attractive modeling language for optimization that allows users to formulate convex optimization problems in a natural, mathematically conventional manner while interfacing with advanced optimization solvers like ECOS and SCS. The attractive usage architecture of CVXR makes it very easy to formulate and re-formulate convex problems, and utilize several solvers with very little change of code - this is the reason it is proposed for this project.
 
 ## Related Work
-A control systems toolbox reached CRAN late last year - as a GSoC 2017 project. The CVXR package was also released on CRAN around the same time. Currently, there is no tool available in the R language that solves optimal control problems. However, these tools exist in MATLAB and Python.
+A [Control Systems Toolbox](https://github.com/benubah/control) reached CRAN late last year - as a GSoC 2017 project. The CVXR package was also released on CRAN around the same time. Currently, there is no tool available in the R language that solves optimal control problems. However, these tools exist in MATLAB and Python.
 
 ## Details of your coding project
 
