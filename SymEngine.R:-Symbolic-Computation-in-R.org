@@ -10,7 +10,7 @@ A prototype has been implemented at [[https://github.com/marlin-na/symengine.R][
 ** Related work
 
 
-- There are several functions in base R for defferentiation, integration, solving
+- There are several functions in base R for differentiation, integration, solving
   system of equations, etc. E.g. `solve`, `stats::D`, `stats::deriv`, `stats::integrate`,
   `stats::numericDeriv`.
 
@@ -68,5 +68,11 @@ Come up with a solution to create a struct, update the struct, delete the struct
 
 ** Solutions of tests
 
+- Name: Jordao Okuma Bragantini
+- Email: jordao.bragantini@gmail.com 
+- University: [[http://www.unicamp.br/unicamp/?language=en][University of Campinas]]
+- Course: Bachelor in Statistics
+- Solution: [[https://github.com/JoOkuma/RCStruct]]
+ 
 Students, please post a link to your test results here.
 
