@@ -67,6 +67,7 @@ Come up with a solution to create a struct, update the struct, delete the struct
 
 
 ** Solutions of tests
+Students, please post a link to your test results here.
 
 - Name: Jordao Okuma Bragantini
 - Email: jordao.bragantini@gmail.com 
@@ -74,5 +75,6 @@ Come up with a solution to create a struct, update the struct, delete the struct
 - Course: Bachelor in Statistics
 - Solution: [[https://github.com/JoOkuma/RCStruct]]
  
-Students, please post a link to your test results here.
+Xin Chen (<https://github.com/irexyc/test-symengine.R>)
+
 
