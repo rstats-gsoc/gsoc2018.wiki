@@ -50,7 +50,8 @@ contacting the mentors above.
   data sets (feature matrices) with varying number of rows and
   columns. Compute timings using microbenchmark::microbenchmark and plot timings versus number of rows and columns -- which is
   faster? Which is more accurate, in terms of objective function
-  values? (the objective function is the logistic loss + L1 penalty, smaller is better)
+  values? (the objective function is the logistic loss + L2 penalty, smaller is better)
+- Medium-Hard: benchmark [[http://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LogisticRegression.html][Scikit-learn's SAGA solver for L1-regularized logistic regression]] against R's glmnet. For a given objective function value (logistic loss + L1 penalty), which computes a faster solution? Or for a given budget on time, which computes a more accurate solution? (lower objective function values) Even better, plot runtime and objective function values (maybe also difference in objective between the two algos) of both algos as a function of data set size (rows and columns) to show which scales to larger data sets better.
 - Hard: write an R package with a simple C++ function that computes the L1-regularized logistic regression objective function, using either the classic .C interface, or the new Rcpp interface. Also write a vectorized R function that computes the same thing. Use testthat::expect_equal to write a test that shows your C++ code and R code compute the same thing.
 
 ** Solutions of tests
