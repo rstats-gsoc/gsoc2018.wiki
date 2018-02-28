@@ -1,0 +1,41 @@
+* English
+R Consortium and the R Community Code of Conduct
+
+The R Consortium, like the R community as a whole, is made up of members from around the globe with a diverse set of skills, personalities, and experiences. It is through these differences that our community experiences great successes and continued growth.
+
+Members of the R Consortium and their representatives are bound to follow this R Community Code of Conduct (which is based on the Python Community Code of Conduct). We encourage all members of the R community to likewise follow these guidelines which help steer our interactions and strive to keep R a positive, successful, and growing community.
+R Community Code of Conduct
+
+A member of the R Community is:
+
+Open: Members of the community are open to collaboration, whether it's on projects, working groups, packages, problems, or otherwise. We're receptive to constructive comment and criticism, as the experiences and skill sets of other members contribute to the whole of our efforts. We're accepting of anyone who wishes to take part in our activities, fostering an environment where all can participate and everyone can make a difference.
+
+Considerate: Members of the community are considerate of their peers — other R users. We're thoughtful when addressing the efforts of others, keeping in mind that oftentimes the labor was completed simply for the good of the community. We're attentive in our communications, whether in person or online, and we're tactful when approaching differing views.
+
+Respectful: Members of the community are respectful. We're respectful of others, their positions, their skills, their commitments, and their efforts. We're respectful of the volunteer efforts that permeate the R community. We're respectful of the processes set forth in the community, and we work within them. When we disagree, we are courteous in raising our issues.
+
+Overall, we're good to each other. We contribute to this community not because we have to, but because we want to. If we remember that, these guidelines will come naturally.
+
+Questions/comments/reports? Please write to the Code of Conduct address: conduct@r-consortium.org. (this will email the Board Chair and R Consortium Program manager). Include any available relevant information, including links to any publicly accessible material relating to the matter. 
+
+* français
+
+R Consortium et le code de conduite communautaire R
+
+Le Consortium R, comme la communauté R dans son ensemble, est composé de membres du monde entier avec un ensemble diversifié de compétences, de personnalités et d'expériences. C'est à travers ces différences que notre communauté connaît de grands succès et une croissance continue.
+
+Les membres du consortium R et leurs représentants sont tenus de respecter ce code de conduite de la communauté R (basé sur le code de conduite de la communauté Python). Nous encourageons tous les membres de la communauté R à suivre également ces directives qui aident à orienter nos interactions et à s'efforcer de garder R une communauté positive, prospère et en croissance.
+
+R Code de conduite communautaire
+
+Un membre de la communauté R est:
+
+Ouvert: les membres de la communauté sont ouverts à la collaboration, que ce soit sur des projets, des groupes de travail, des packages, des problèmes ou autres. Nous sommes réceptifs aux commentaires constructifs et aux critiques, car les expériences et les compétences des autres membres contribuent à l'ensemble de nos efforts. Nous acceptons tous ceux qui souhaitent participer à nos activités, en favorisant un environnement où tous peuvent participer et chacun peut faire la différence.
+
+Considérant: Les membres de la communauté sont attentifs à leurs pairs - autres utilisateurs de R. Nous sommes réfléchis quand nous nous adressons aux efforts des autres, en gardant à l'esprit que souvent le travail était accompli simplement pour le bien de la communauté. Nous sommes attentifs à nos communications, que ce soit en personne ou en ligne, et nous faisons preuve de tact lorsque nous abordons des points de vue différents.
+
+Respectueux: Les membres de la communauté sont respectueux. Nous respectons les autres, leurs positions, leurs compétences, leurs engagements et leurs efforts. Nous sommes respectueux des efforts de bénévolat qui imprègnent la communauté R. Nous respectons les processus établis dans la communauté et nous travaillons en leur sein. Quand nous ne sommes pas d'accord, nous sommes courtois pour soulever nos problèmes.
+
+Dans l'ensemble, nous sommes bons les uns envers les autres. Nous contribuons à cette communauté non pas parce que nous le devons, mais parce que nous le voulons. Si nous nous en souvenons, ces lignes directrices viendront naturellement.
+
+Questions / commentaires / rapports? Veuillez écrire à l'adresse du code de conduite: conduct@r-consortium.org. (ceci enverra un courriel au président du conseil et au gestionnaire du programme du consortium R). Inclure toute information pertinente disponible, y compris des liens vers tout matériel accessible au public relatif à la question.
