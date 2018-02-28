@@ -1,4 +1,4 @@
-As a participant in Google Summer of Code, please abide by the following codes of conduct, adapted from RConsortium and RLadies.
+As a participant in Google Summer of Code, please abide by the following codes of conduct, adapted from [[https://wiki.r-consortium.org/view/R_Consortium_and_the_R_Community_Code_of_Conduct][RConsortium]] and [[https://github.com/rladies/starter-kit/wiki/Code-of-Conduct][RLadies]].
 
 * English
 
