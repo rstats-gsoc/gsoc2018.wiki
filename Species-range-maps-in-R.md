@@ -61,9 +61,9 @@ and R since 2012.
 Students, please do one or more of the following tests before
 contacting the mentors above.
 
-- Easy: write a script to download occurrence data from GBIF for a species and display them on a map
-- Medium: Draw a convex hull polygon around the points in the earlier test.
-- Hard: Clip the polygon you generated in medium test to world map (Keep only part of the polygon which is on land).
+- **Easy:** write a script to download occurrence data from GBIF for a species and display them on a map
+- **Medium:** Draw a convex hull polygon around the points in the earlier test.
+- **Hard:** Clip the polygon you generated in medium test to world map (Keep only part of the polygon which is on land).
 
 
 ## Solutions of tests
