@@ -150,7 +150,7 @@ the mentors above. As far as the workflow goes:
     [pkgdown page](http://styler.r-lib.org/index.html). In your own words, 
     explain why an approach with a nested parse data structure was preferred 
     over an approach with a flat parse structure. Bonus: If you look at the 
-    source code, you can see that the nested structure is at some point 
+    source code, you can see that, at some point, the nested structure is 
     converted into a flat structure again before some transformations take 
     place. Explain why we transform the nested parse data into a flat 
     parse data and don't serialise the nested structure right away.
