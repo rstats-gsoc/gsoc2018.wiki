@@ -149,7 +149,11 @@ the mentors above. As far as the workflow goes:
   - Easy: Read the vignettes of the styler 
     [pkgdown page](http://styler.r-lib.org/index.html). In your own words, 
     explain why an approach with a nested parse data structure was preferred 
-    over an approach with a flat parse structure.
+    over an approach with a flat parse structure. Bonus: If you look at the 
+    source code, you can see that the nested structure is at some point 
+    converted into a flat structure again before some transformations take 
+    place. Explain why we transform the nested parse data into a flat 
+    parse data and don't serialise the nested structure right away.
   - Medium: Get familiar with the testing infrastructure used in styler.
     The workhorse functions are defined in R/serialized\_tests.R and
     pretty much every test uses it. The message sent to the console if
