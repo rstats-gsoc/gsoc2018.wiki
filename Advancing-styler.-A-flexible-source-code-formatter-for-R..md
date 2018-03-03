@@ -61,7 +61,7 @@ code is tested. As styler is a project with currently more than 6
 thousand lines of source code (in the R/ directory only, not including
 any tests, vignettes etc.), this will take a bit of time. Code
 contributed by the student should be indistinguishable from existing
-source code and frictions should be avoided to the extend possible.
+source code and frictions should be avoided to the extent possible.
 
 As far as actual contributions to styler go, there are two main
 categories the student can contribute to: Postponed issues and further
@@ -69,24 +69,24 @@ ideas:
 
 ## Postponed issues
 
-There is a number of [issues](https://github.com/r-lib/styler/issues?utf8=✓&q=label%3A%22Status%3A+Postponed%22+)
+There are a number of [issues](https://github.com/r-lib/styler/issues?utf8=✓&q=label%3A%22Status%3A+Postponed%22+)
 in the GitHub repository of styler that were closed and labeled with
 “Status: Postponed” and are to be resolved at some point, better
 sooner than later. They can be grouped into the following categories:
 
 - Infrastructure.
 - Edge cases and cases not yet covered in the tidyverse style guide
-  (need to adapt tidyverse style guide in sync with these changes):
+  (need to adapt tidyverse style guide in sync with these changes).
 - New styling rules.
 - New functionality in terms of UI.
 
-Solving a few, easy-to-tackle postponed issuses (can be found by filtering 
+Solving a few, easy-to-tackle postponed issues (can be found by filtering 
 issues by label) could help the student to get familar with the code base while
 starting to make some contributions to the project.
 
 ## Further ideas
 
-There is quite a few ideas how styler could be improved or extended. Here
+There are a number of ways styler could be improved or extended. Here
 are a few, sorted according to priority. However, we'd like to encourage the 
 student to propose a road map.
 
@@ -97,7 +97,7 @@ student to propose a road map.
 - A Domain Specific Language (e.g. YAML-based) to store styling specification
   of a project.
 - Implementing a more sophisticated Add-in in which styling rules
-  can be checked unchecked individually, allowing for a very custom styling.
+  can be checked & unchecked individually, allowing for easily customizable styling.
 - Implementing an algorithm that can detect style given a code base (and 
   potentially style guides to match it against).
 
@@ -156,7 +156,7 @@ the mentors above. As far as the workflow goes:
     parse data and don't serialise the nested structure right away.
   - Medium: Get familiar with the testing infrastructure used in styler.
     The workhorse functions are defined in R/serialized\_tests.R and
-    pretty much every test uses it. The message sent to the console if
+    pretty much every test uses these. The message sent to the console if
     the *-in.R and *-out.R are different ends with some Boolean value
     that does not belong to the message. Can you fix this and explain
     what the problem was? Hint: To see the message displayed, you must
