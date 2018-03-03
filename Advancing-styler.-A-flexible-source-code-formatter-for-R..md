@@ -26,7 +26,7 @@ repeat (and extend) what we stated about them last year.
   - Google’s [R formatter](https://github.com/google/rfmt): Aims at
     producing “aesthetically appealing” formatting by using an
     optimization approach ([technical
-    report](https://research.google.com/pubs/pub44667.html%5D)),
+    report](https://research.google.com/pubs/pub44667.html)),
     requires Python.
   - “Reformat code” command in RStudio: Cannot be easily automated,
     implemented in Java. Applied style is just slightly different from
