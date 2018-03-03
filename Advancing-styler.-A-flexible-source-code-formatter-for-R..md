@@ -69,7 +69,7 @@ ideas:
 
 ## Postponed issues
 
-There are a number of [issues](https://github.com/r-lib/styler/issues?utf8=✓&q=label%3A%22Status%3A+Postponed%22+)
+There is a number of [issues](https://github.com/r-lib/styler/issues?utf8=✓&q=label%3A%22Status%3A+Postponed%22+)
 in the GitHub repository of styler that were closed and labeled with
 “Status: Postponed” and are to be resolved at some point, better
 sooner than later. They can be grouped into the following categories:
