@@ -120,7 +120,7 @@ The mentors for this project are:
   - Lorenz Walthert (<lorenz.walthert@icloud.com>, principal mentor) is
     the maintainer of styler, former student of the styler Google Summer
     of Code Project 2017 and student of statistics, living in Zurich.
-  - Kirill Müller (<krmlr@gmail.com>, secondary mentor) is the creator
+  - Kirill Müller (<krlmlr@mailbox.org>, secondary mentor) is the creator
     of styler, last year’s mentor of the styler Google Summer of Code
     Project and active contributor to the tidyverse and r-lib, living in
     Zurich.
