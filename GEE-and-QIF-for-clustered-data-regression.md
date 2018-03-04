@@ -41,3 +41,6 @@ contacting the mentors above.
 Students, please post a link to your test results here.
 
 https://github.com/AnanyaTyagi/gsoc2018.git
+
+- Name: Yuze Zhou
+- Solutions: https://github.com/zhouyuze/gsoc_test
