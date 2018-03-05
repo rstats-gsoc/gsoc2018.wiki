@@ -8,7 +8,7 @@ Beyond its use for Exploratory Data Analysis ("EDA"),
 multivariate analysis also allows for principled *Data-Driven Discovery*: 
 finding meaningful, actionable, and reproducible structure in large data sets. 
 Classical techniques for multivariate analysis have proven immensely 
-successful throught history, but modern Data-Driven Discovery requires
+successful through history, but modern Data-Driven Discovery requires
 new techniques to account for the specific complexities of modern data. 
 We propose a new unified framework for **Modern Multivariate Analysis** ("MoMA"), 
 which will provide a unified and flexible baseline for future research in multivariate
@@ -104,7 +104,7 @@ but does not implement the full `MoMA` algorithm.
      - Group sparsity [29]
      - Ordered fusion using the "fused lasso" [30]
      - Unordered fusion using a convex clustering penalty [31,32]
-     - Smoothing with respect to an arbirary basis
+     - Smoothing with respect to an arbitrary basis
      - Orthogonalization with respect to an arbitrary basis
      - Non-Negativity constraints
 
@@ -135,9 +135,9 @@ higher-order arrays in `Armadillo` or `Eigen`.
 
 ## Expected Impact
 
-Multivariate Analysis techniques are indispensible for true Data Driven Discovery, 
+Multivariate Analysis techniques are indispensable for true Data Driven Discovery, 
 but a unified and easy-to-use framework has been lacking to date. Individual
-packages allow for certain special casses handled by `MoMA`, but for advanced
+packages allow for certain special cases handled by `MoMA`, but for advanced
 cases, no standard packaged solution is available. The `MoMA` package will 
 provide the first *unified* toolbox for all forms of high-dimensional
 multivariate analysis in `R` or any other language. `MoMA` will empower 
@@ -152,7 +152,7 @@ specific structure of their data and allow for truly Modern Multivariate Analysi
 
     Jan and Dan Duncan Neurological Research Institute, Baylor College of Medicine and Texas Children's Hospital
 
-- [Michael Weylandt](http://github.com/michaelweylandt) ([michael.weylandt@rice.edu](mailto:michael.weylandt@rice.edu)): Impelementation
+- [Michael Weylandt](http://github.com/michaelweylandt) ([michael.weylandt@rice.edu](mailto:michael.weylandt@rice.edu)): Implementation
 
     Department of Statistics, Rice University
 
