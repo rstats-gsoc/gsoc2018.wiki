@@ -4,7 +4,12 @@ R has excellent support for regularized linear models, which are
 important machine learning models. For example, the glmnet package
 implements a coordinate descent algorithm for elastic net regularized
 generalized linear models. However there is not yet an implementation
-of the fast new [[https://arxiv.org/abs/1407.0202][SAGA]] algorithm in R, [[https://www.di.ens.fr/~fbach/Defazio_NIPS2014.pdf][NIPS'14 paper]]. The goal of this project is to
+of the fast new [[https://arxiv.org/abs/1407.0202][SAGA]] algorithm in R, [[https://www.di.ens.fr/~fbach/Defazio_NIPS2014.pdf][NIPS'14 paper]].
+
+Importantly, there is evidence
+in Fig 2 of [[https://link.springer.com/article/10.1007/s10107-016-1030-6][the SAG journal paper]] that SAG is significantly faster than coordinate descent on a wide range of L2-regularized problems. (since SAGA iterations are similar to SAG, we expect similar speedups for SAGA over coordinate descent for L1-regularized problems)
+
+ The goal of this project is to
 provide an R package implementing SAGA for solving L1-regularized
 generalized linear models.
 
