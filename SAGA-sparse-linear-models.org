@@ -57,3 +57,7 @@ contacting the mentors above.
 ** Solutions of tests
 
 Students, please post a link to your test results here.
+
+- Johan Larsson
+  - [[https://jolars.github.io/gsoc18saga/articles/test-results.html][Results]]
+  - [[https://github.com/jolars/gsoc18saga][Source code]]
