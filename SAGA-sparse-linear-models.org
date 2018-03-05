@@ -25,6 +25,7 @@ solving L2-regularized problems.
 ** Details of your coding project
 
 - Port the SAGA code from Python to an R package.
+- implement all loss families from glmnet. (poisson, binomial, etc)
 - vignette with speed/optimality comparisons with glmnet.
 - Put it on CRAN.
 
@@ -41,7 +42,7 @@ of the tests below.
 
 - Toby Hocking <toby.hocking@r-project.org> is a machine learning
   researcher who mentored the previous SAG R-GSOC student.
-- NEED ANOTHER MENTOR: any interested students should email the scikit-learn developers to find out who is familiar with their SAGA implementation, and then ask that person if he/she can mentor.
+- [[http://github.com/michaelweylandt][Michael Weylandt]] has experience with R packages and convex optimization algorithms.
 
 ** Tests
 
