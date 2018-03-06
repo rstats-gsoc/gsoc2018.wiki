@@ -44,6 +44,6 @@ of the tests below.
 
 **Hard:** Make your easy task into R functions, remembering to include checks on your code.  Write a package which includes tests for your functions.  Upload to github and link in `TravisCI` testing and code coverage via `covr`.
 
-** Solutions of tests
+## Solutions of tests
 
 Students, please post a link to your test results here.
