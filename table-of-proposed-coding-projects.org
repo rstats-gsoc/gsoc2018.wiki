@@ -15,7 +15,6 @@ Students, please look for a project that interests you in the table below. Befor
 | [[Animated interactive ggplots]]                    | need students  | TD Hocking, F Khan                         | JavaScript               |
 | [[Complex space time]]                              | need students  | Laura Sangalli, Luca Formaggia, Eardi Lila | R, C++                   |
 | [[Multi-Armed-Bandit]]                              | need students  | Wei Qian, Nathaniel Helwig                 | R, C++                   |
-| [[Comparing MCMC runs]]                             | need students  | Perry de Valpine, Daniel Turek             | html, possibly shiny     |
 | [[Clustering Model for ordinal data]]               | need students  | [[http://eric.univ-lyon2.fr/~jjacques/][Julien Jacques]] & [[http://math.univ-lille1.fr/~biernack/][Christophe Biernacki]]      | shiny, RcppArmadillo     |
 | [[Constrained changepoint detection]]               | need students  | TD Hocking, G Rigaill                      | C++                      |
 | [[Max margin interval trees]]                       | need students  | A Drouin, T Hothorn                        | C++                      |
