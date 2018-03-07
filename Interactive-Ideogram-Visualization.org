@@ -93,4 +93,4 @@ contacting the mentors above.
 
 Students, please post a link to your test results here.
 
-https://github.com/joaopab1337/GSoC-Rtests
+https://www.github.com/joaopab1337/GSoC-Rtests
