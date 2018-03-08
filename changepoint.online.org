@@ -40,7 +40,7 @@ of the tests below.
 
 *Easy:* Download and install the `changepoint` and `ecp` packages.  Write a `for` loop to analyze a data set with an increasing number of data points.  Graph the ouput adding a new timepoint in each iteration of the loop and updating the best changepoint locations.
 
-*Medium:* Fork the [[https://github.com/rkillick/changepoint][`changepoint`]], [[https://github.com/KayleaHaynes/changepoint.np][`changepoint.np`], [[https://github.com/rkillick/EnvCpt][`EnvCpt`]] or [[https://github.com/zwenyu/ecp][ecp]] packages on github and write some new tests to increase the code coverage.  Commit these back to the main repository.
+*Medium:* Fork the [[https://github.com/rkillick/changepoint][`changepoint`]], [[https://github.com/KayleaHaynes/changepoint.np][`changepoint.np`]], [[https://github.com/rkillick/EnvCpt][`EnvCpt`]] or [[https://github.com/zwenyu/ecp][ecp]] packages on github and write some new tests to increase the code coverage.  Commit these back to the main repository.
 
 *Hard:* Make your easy task into R functions, remembering to include checks on your code.  Write a package which includes tests for your functions.  Upload to github and link in `TravisCI` testing and code coverage via `covr`.
 
