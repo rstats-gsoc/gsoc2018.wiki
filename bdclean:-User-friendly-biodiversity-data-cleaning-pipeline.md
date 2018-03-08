@@ -18,7 +18,7 @@ There are several R packages which have great data check and cleaning functions 
 
 ## Expected impact
 
-The package bdclean is already in making and initial user response has been good. The modular approach to plug in data checking and cleaning functions would make this package one stop shop for all biodiversity data cleaning needs. 
+The package bdclean is already in making and initial user response has been good. The modular approach to plug in data checking and cleaning functions would make this package one stop shop for many biodiversity data cleaning needs. 
 
 ## Mentors
 
@@ -31,7 +31,7 @@ rgbif, rvertnet, rinat, bdvis and so on. Has been involved with GSoC
 and R since 2012.
 - Tomer Gueta  <tomer.gu@gmail.com> is the author of R package bdclean and has been working with large biodiversity datasets for several years. Part of his research is dealing with integrating data-cleaning with data analysis to enhance usability of biodiversity big-data.
 - Narayani Barve <narayani.ky@gmail.com> is a biodiversity informatics scientist and was a GSoC student (2015) as well as mentor (2016-2017), has developed [package ENMGadgets](https://github.com/narayanibarve/ENMGadgets). Has extensive experience working with spatial information.
-- Yohay Carmel <yohay@technion.ac.il> Associate Professor, Faculty of Civil and Environmental Engineering, Technion. Yohay is an ecologist dealing with wide range of biodiversity research.
+- Yohay Carmel <yohay@technion.ac.il> Associate Professor, Faculty of Civil and Environmental Engineering, Technion. Yohay is an ecologist dealing with a wide range of biodiversity research.
 
 ## Tests
 
