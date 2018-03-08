@@ -152,6 +152,5 @@ be selected.
 ** Solutions of tests
 
 - Students, please post a link to your test results here.
-[I'm an inline-style link](https://www.google.com)
-[Adrián Blanco](https://github.com/adrianblanco) 
-* Easy test: [Gapminder world poster with animint](http://bl.ocks.org/adrianblanco/raw/094bac48c6d2662da83ed66b780e8710/)
+[[https://github.com/adrianblanco][Adrián Blanco]]
+* Easy test: [[http://bl.ocks.org/adrianblanco/raw/094bac48c6d2662da83ed66b780e8710/][Gapminder world poster with animint]
