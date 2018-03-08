@@ -153,4 +153,4 @@ be selected.
 
 - Students, please post a link to your test results here.
 [[https://github.com/adrianblanco][Adrián Blanco]]
-- Easy test: [[http://bl.ocks.org/adrianblanco/raw/094bac48c6d2662da83ed66b780e8710/]][Gapminder world poster with animint]
+- Easy test: [[http://bl.ocks.org/adrianblanco/raw/094bac48c6d2662da83ed66b780e8710/][Gapminder world poster with animint]]
