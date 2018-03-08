@@ -30,7 +30,7 @@ By offering a collection of ready-to-use solutions for data quality assessment, 
 Students, please contact mentors below after completing at least one of the tests below.
 * Tomer Gueta  <tomer.gu@gmail.com> is the author of R package bdclean and has been working with large biodiversity datasets for several years. Part of his research is dealing with integrating data-cleaning with data analysis to enhance usability of biodiversity big-data.
 * Vijay Barve <vijay.barve@gmail.com> is a biodiversity data scientist and has contributed to several R packages related to biodiversity i.e. rgbif, rvertnet, rinat, bdvis and so on.
-* Yohay Carmel <yohay@technion.ac.il> Associate Professor, Faculty of Civil and Environmental Engineering, Technion. Yohay is an ecologist dealing with wide range of biodiversity research.
+* Yohay Carmel <yohay@technion.ac.il> Associate Professor, Faculty of Civil and Environmental Engineering, Technion. Yohay is an ecologist dealing with wide a range of biodiversity research.
 
 ## Tests
 * Easy: Download 10,000 GBIF’s occurrence records of Bats in Australia (georeferenced records only), using the [‘rgbif’ R package](https://cran.r-project.org/web/packages/rgbif/index.html). 
