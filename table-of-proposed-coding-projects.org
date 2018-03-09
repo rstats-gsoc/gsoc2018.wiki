@@ -11,7 +11,7 @@ Students, please look for a project that interests you in the table below. Befor
 | [[Multi-task learning]]                             | need mentors   |                                            | C++                      |
 | [[Optimal Control]]                                  | need mentors   |                                            |                      |
 | [[Caffe deep neural networks]]                      | need mentors   |                                            | C++                      |
-| [[https://github.com/rstats-gsoc/gsoc2018/wiki/rTrawl][rTrawl]] | potential student | [[https://github.com/braverock][B Peterson]], [[https://github.com/kboudt][K Boudt]] | C |
+| [[https://github.com/rstats-gsoc/gsoc2018/wiki/rTrawl:-trawl-processes-in-R][rTrawl]] | potential student | [[https://github.com/braverock][B Peterson]], [[https://github.com/kboudt][K Boudt]] | C |
 | [[https://github.com/rstats-gsoc/gsoc2018/wiki/changepoint.online][Online changepoint detection]] | need students | Rebecca Killick, David Matteson | C |
 | [[Animated interactive ggplots]]                    | need students  | TD Hocking, F Khan                         | JavaScript               |
 | [[Complex space time]]                              | need students  | Laura Sangalli, Luca Formaggia, Eardi Lila | R, C++                   |
