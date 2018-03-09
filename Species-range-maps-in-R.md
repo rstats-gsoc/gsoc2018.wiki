@@ -2,7 +2,7 @@
 
 In biodiversity science, understanding distributions of species 
 is very important. Range maps are simple representations of where 
-a species can be found. (e.g [MoL1](https://mol.org//species/Harpactes_fasciatus), [MoL2](https://mol.org//species/Trimeresurus_malabaricus), [IUCN1](http://maps.iucnredlist.org/map.html?id=172680) These range maps 
+a species can be found. (e.g [MoL1](https://mol.org//species/Harpactes_fasciatus), [MoL2](https://mol.org//species/Trimeresurus_malabaricus), [IUCN1](http://maps.iucnredlist.org/map.html?id=172680)) These range maps 
 have numerous applications in analysis of biodiversity data. 
 There are various approaches to generate these range maps 
 ([Ref](http://www.dpi.inpe.br/referata/arq/5.Graham_Hijmans_2006.pdf)). 
