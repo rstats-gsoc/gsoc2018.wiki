@@ -42,7 +42,7 @@ of the tests below.
 
 - [Vissarion Fisikopoulos](https://vissarion.github.io) <vissarion.fisikopoulos at gmail.com> is an expert in computational geometry and optimization, and has previous GSOC experience with Boost C++ libraries in 2016-2017.
 
-- [Zafeirakis Zafeirakopoulos](http://zaf.zafeirakopoulos.info/index.html) <zafeirakopoulos@gmail.com> is an expert in implementing and benchmarking geometric and algebraic algorithms and has long experience with mathematical software like SageMath and R.
+- [Zafeirakis Zafeirakopoulos](http://zaf.zafeirakopoulos.info/index.html) <zafeirakopoulos at gmail.com> is an expert in implementing and benchmarking geometric and algebraic algorithms and has long experience with mathematical software like SageMath and R.
 
 ## Tests
 
