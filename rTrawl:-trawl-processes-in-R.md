@@ -18,7 +18,7 @@ Due to the nature of the applications, computation speed needs to be as fast as 
 The first phase consists of implementing the flexible simulation framework, including different parametric and non-parametric trawls and Lévy seeds.
 
 ### Phase 2
-Next, the aim is to provide coherent all-containing estimation package. Hence, the different estimators discussed above need to implemented.
+Next, the aim is to provide coherent all-containing estimation package. Hence, the different estimators discussed above need to be implemented.
 
 ### Phase 3
 In the last stage, the project is finalised by commenting the code and providing examples for the use of the newly implemented estimators. A vignette showing an overview of the different simulation options and estimation techniques will be written which also clearly explains the differences in use and best application practices.
