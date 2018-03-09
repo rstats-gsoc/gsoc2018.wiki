@@ -33,7 +33,7 @@ Currently, no open source code is available. Hence, industry professionals as we
 
 # Tests
 Applicants have to be able to show that they have:
-* A good working knowledge of programming in R, C, Rcpp and C++;
+* A good working knowledge of programming in R and C;
 * A good working knowledge of Roxygen for the documentation;
 * A good working knowledge of Rmarkdown/LaTeX for the vignette;
 * Familiarities with the construction of R packages;
