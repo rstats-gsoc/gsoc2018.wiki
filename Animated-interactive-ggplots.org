@@ -155,4 +155,4 @@ be selected.
 [[https://github.com/adrianblanco][Adrián Blanco]]
 - Easy test: [[http://bl.ocks.org/adrianblanco/raw/094bac48c6d2662da83ed66b780e8710/][Gapminder world poster with animint]]
 [[https://github.com/vivekktiwari][Vivek Kumar]]
--Easy test: [[http://bl.ocks.org/vivekktiwari/raw/f84b0c0dd46e7583c07a3a041a670c87/][pseudo facebook data mapping (jitter) with animnint]]
+- Easy test: [[http://bl.ocks.org/vivekktiwari/raw/f84b0c0dd46e7583c07a3a041a670c87/][pseudo facebook data mapping (jitter) with animnint]]
