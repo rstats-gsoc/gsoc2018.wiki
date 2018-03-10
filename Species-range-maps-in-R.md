@@ -46,7 +46,7 @@ generating each one by hand.
 Students, please contact mentors below after completing at least one
 of the tests below.
 
-- Narayani Barve <narayani.ky@gmail.com> is a biodiversity informatics 
+- Narayani Barve <narayani.ku@gmail.com> is a biodiversity informatics 
 scientist and was a GSoC student (2015) as well as mentor (2016-2017), 
 has developed a package ENMGadgets. Has extensive experience working 
 with spatial information.
