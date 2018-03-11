@@ -1,5 +1,3 @@
-## Background
-
 Quantile regression models provide fitted values for the response that can be any quantile, rather than the mean value. They are widely used in population studies, and process control. It was proposed in a seminal paper by Koenker and Basset (1978). Many new approaches have been developed in recent years, and there are several R packages available: quantreg, gbm, quantregForest, qrnn, ALDqr and bayesQR. 
 
 A review paper by Koenker (2017) recommends that more diagnostics should be provided for modeling. This is the purpose of this project, to provide more diagnostic methods for quantile models, particularly focusing on models available in current R packages. 
