@@ -40,7 +40,7 @@ A successful project will lead to a more stable, more feature complete package a
 
 ## Tests 
 - Easy: install RcppSMC from CRAN and apply one or more of the example samplers to your own data set.
-- Medium: implement an SMC algorithm of your choice using the RcppSMC algorithm. Turn your code into an R package that passes the `R CMD check --as-cran` test.
+- Medium: implement an SMC algorithm of your choice using the RcppSMC package. Turn your code into an R package that passes the `R CMD check --as-cran` test.
 - Hard: fork the RcppSMC repository; address one of the [outstanding simple issues](https://github.com/rcppsmc/rcppsmc/issues/31) and submit a pull request containing your solution.
 
 ## Solutions of tests
@@ -51,3 +51,4 @@ Name: Tiberiu Lepadatu
 
 Solution: I have gone through the documentation and I have tried some of the functions on my data. Can you please elaborate on the medium test?
 
+[Adam] I've corrected an obvious typo (RcppSMC Algorithm should have read RcppSMC package and now does); I'd be happy to elaborate offline if you can send me an email letting me know where to start from (e.g. how much, if anything, do you know about SMC algorithms at this stage?)
