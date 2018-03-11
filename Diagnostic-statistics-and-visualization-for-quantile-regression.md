@@ -4,7 +4,7 @@ A review paper by Koenker (2017) recommends that more diagnostics should be prov
 
 ## Related work
 
-One of the benefits of quantile models, is they are being robust to outliers. This is because only the observations within a band of the quantile to be estimated are used to fit the model. However, there are no diagnostics to actually assess the effect of outliers of the model fitting, and how they might affect some quantiles more than others. 
+One of the benefits of quantile models, is that they are inherently robust to outliers. This is because only the observations within a band of the quantile to be estimated are used to fit the model. However, there are no diagnostics to actually assess the effect of outliers of the model fitting, and how they might affect some quantiles more than others. 
 
 The R package, quokar, available on CRAN, makes a start on this. It provides diagnostics using L1 estimation. L1-quantile estimation tends to resists well vertical outliers (outliers in the y-space), but are still sensitive to data points outlying in x-space with breakdown point which equals 0. A more robust method was proopsod in Rousseeuw and Huber (1999), based on the concept of regression depth.  
 
