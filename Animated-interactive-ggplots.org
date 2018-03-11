@@ -156,4 +156,4 @@ be selected.
 - Easy test: [[http://bl.ocks.org/adrianblanco/raw/094bac48c6d2662da83ed66b780e8710/][Gapminder world poster with animint]]
 [[https://github.com/vivekktiwari][Vivek Kumar]]
 - Easy Test Result: [[http://bl.ocks.org/vivekktiwari/raw/f84b0c0dd46e7583c07a3a041a670c87/][pseudo facebook data mapping (jitter) with animnint]]
-- Source Code: [[https://github.com/vivekktiwari/Animint-Examples] [Click Here]]
+- Source Code: [[https://github.com/vivekktiwari/Animint-Examples/][Click Here]]
