@@ -8,7 +8,7 @@ A second extension entails improving the speed and breadth of the textual sentim
 Thirdly, the modelling component of the package has to be expanded. Sparse regression is useful in many setups, but not in all. An easy interface needs to be added for simple linear and logistic regression, univariate and cross-correlation sentiment time series analysis, optimization tools across textual sentiment dimensions (features, aggregation options and computation methods) for specific objective functions, and ensemble machine learning algorithms.
 
 The reference to the current vignette:
-- Ardia, David and Bluteau, Keven and Borms, Samuel and Boudt, Kris, The R Package Sentometrics to Compute, Aggregate and Predict with Textual Sentiment (November 9, 2017). Available at SSRN: https://ssrn.com/abstract=3067734.
+- Ardia, Bluteau, Borms, and Boudt, Kris, The R Package Sentometrics to Compute, Aggregate and Predict with Textual Sentiment (November 9, 2017). Available at SSRN: https://ssrn.com/abstract=3067734.
 
 # Related work
 The **quanteda** package is used as the text mining backend in **sentometrics**. It offers many great tools, but a clear-cut approach to textual sentiment analysis is not part of them. 
