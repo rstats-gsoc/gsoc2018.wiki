@@ -1,10 +1,10 @@
-** Background
+## Background
 
 Quantile regression models provide fitted values for the response that can be any quantile, rather than the mean value. They are widely used in population studies, and process control. It was proposed in a seminal paper by Koenker and Basset (1978). Many new approaches have been developed in recent years, and there are several R packages available: quantreg, gbm, quantregForest, qrnn, ALDqr and bayesQR. 
 
 A review paper by Koenker (2017) recommends that more diagnostics should be provided for modeling. This is the purpose of this project, to provide more diagnostic methods for quantile models, particularly focusing on models available in current R packages. 
 
-** Related work
+## Related work
 
 One of the benefits of quantile models, is they are being robust to outliers. This is because only the observations within a band of the quantile to be estimated are used to fit the model. However, there are no diagnostics to actually assess the effect of outliers of the model fitting, and how they might affect some quantiles more than others. 
 
@@ -22,7 +22,7 @@ Mizera, Ivan, and Milos Volauf. "Continuity of halfspace depth contours and maxi
 
 Van Aelst, Stefan, and Peter J. Rousseeuw. "Robustness of deepest regression." Journal of Multivariate Analysis 73.1 (2000): 82-106.
 
-** Details of your coding project
+## Details of your coding project
 
 This project will extend the quokar package, in the following ways: 
 
@@ -30,11 +30,11 @@ This project will extend the quokar package, in the following ways:
 - develop visualization methods to display outlier diagnostics
 - write vignettes to document usage.
 
-** Expected impact
+## Expected impact
 
 The extended package quokar will provide diagnostics to help with each of the existing modeling packages. It will provide new ways to do sensitivity analysis with quantile regression.
 
-** Mentors
+## Mentors
 
 Students, please contact mentors below after completing at least one
 of the tests below.
@@ -42,7 +42,7 @@ of the tests below.
 - Dianne Cook <dicook@monash.edu>, author of GGally, nullabor, tourr
 - Kris Boudt <Kris.Boudt@vub.be>
 
-** Tests
+## Tests
 
 Students, please do one or more of the following tests before
 contacting the mentors above.
@@ -51,6 +51,6 @@ contacting the mentors above.
 - (Medium) Make plots illustrating the simplex algorithm or interior point algorithm for estimating linear quantile regression parameters.
 - (Hard) Make plots illustrating the interior point algorithm for estimating **non-linear** quantile regression parameters.
 
-** Solutions of tests
+## Solutions of tests
 
 Students, please post a link to your test results here.
