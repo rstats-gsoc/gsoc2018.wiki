@@ -46,7 +46,7 @@ The package **sentometrics**, as initiated during last year's Google Summer of C
 [Ardia David](https://github.com/ArdiaD), Assistant Professor of Finance, 
 University of Neuchâtel and Laval University
 
-[Keven Bluteau](https://github.com/keblu), Researcher
+[Keven Bluteau](https://github.com/keblu), Researcher,
 University of Neuchâtel and Vrije Universiteit Brussel
 
 [Kris Boudt](https://github.com/kboudt), Associate Professor of Finance and Econometrics, Vrije Universiteit Brussel and Vrije Universiteit Amsterdam.
