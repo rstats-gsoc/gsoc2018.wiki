@@ -56,4 +56,5 @@ contacting the mentors above.
 ## Solutions of tests
 
 Students, please post a link to your test results here.
+- Runtian Zhai [Solution](https://github.com/RuntianZ/VolEsti)
 - Chaman Agrawal [Solution](https://github.com/ChamanAgrawal/Volume-approximation)
