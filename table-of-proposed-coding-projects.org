@@ -6,6 +6,7 @@ Students, please look for a project that interests you in the table below. Befor
 | Proposal                                        | Status         | Mentors                                    | Non-R languages?         |
 |-------------------------------------------------+----------------+--------------------------------------------+--------------------------|
 | [[MENTORS: Copy this template!]]                    |                |                                            |                          |
+| [[https://github.com/rstats-gsoc/gsoc2018/wiki/sentometrics][sentometrics]] | student proposed | [[https://github.com/ArdiaD][D Ardia]], [[https://github.com/keblu][K Bluteau]], [[https://github.com/kboudt][K Boudt]] | C++ |
 | [[GPU data frame]]                                  | need mentors   |                                            | yes                      |
 | [[SPArse Modeling Sofware]]                         | need mentors   |                                            | C++                      |
 | [[Multi-task learning]]                             | need mentors   |                                            | C++                      |
