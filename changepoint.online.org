@@ -56,4 +56,4 @@ University: Lancaster University
 
 Course: BSc Mathematics and Statistics
 
-Solution to Easy Test: https://github.com/AndrewC1998/changepoint.online-tests
+Solution to Easy Test: [[https://github.com/AndrewC1998/changepoint.online-tests][Easy Test]]
