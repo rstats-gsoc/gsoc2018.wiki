@@ -47,3 +47,9 @@ of the tests below.
 ** Solutions of tests
 
 Students, please post a link to your test results here.
+
+Name:Andrew Connell
+Email: a.connell1@lancaster.ac.uk
+University: Lancaster University
+Course: BSc Mathematics and Statistics
+Solution to Easy Test: https://github.com/AndrewC1998/changepoint.online-tests
