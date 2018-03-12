@@ -7,11 +7,6 @@ Students, please look for a project that interests you in the table below. Befor
 |-------------------------------------------------+----------------+--------------------------------------------+--------------------------|
 | [[MENTORS: Copy this template!]]                    |                |                                            |                          |
 | [[https://github.com/rstats-gsoc/gsoc2018/wiki/sentometrics][sentometrics]] | student proposed | [[https://github.com/ArdiaD][D Ardia]], [[https://github.com/keblu][K Bluteau]], [[https://github.com/kboudt][K Boudt]] | C++ |
-| [[GPU data frame]]                                  | need mentors   |                                            | yes                      |
-| [[SPArse Modeling Sofware]]                         | need mentors   |                                            | C++                      |
-| [[Multi-task learning]]                             | need mentors   |                                            | C++                      |
-| [[Optimal Control]]                                  | need mentors   |                                            |                      |
-| [[Caffe deep neural networks]]                      | need mentors   |                                            | C++                      |
 | [[https://github.com/rstats-gsoc/gsoc2018/wiki/rTrawl:-trawl-processes-in-R][rTrawl]] | student proposed | [[https://github.com/braverock][B Peterson]], [[https://github.com/kboudt][K Boudt]] | C |
 | [[https://github.com/rstats-gsoc/gsoc2018/wiki/changepoint.online][Online changepoint detection]] | need students | Rebecca Killick, David Matteson | C |
 | [[Animated interactive ggplots]]                    | need students  | TD Hocking, F Khan                         | JavaScript               |
@@ -20,9 +15,7 @@ Students, please look for a project that interests you in the table below. Befor
 | [[Clustering Model for ordinal data]]               | need students  | [[http://eric.univ-lyon2.fr/~jjacques/][Julien Jacques]] & [[http://math.univ-lille1.fr/~biernack/][Christophe Biernacki]]      | shiny, RcppArmadillo     |
 | [[Constrained changepoint detection]]               | need students  | TD Hocking, G Rigaill                      | C++                      |
 | [[Max margin interval trees]]                       | need students  | A Drouin, T Hothorn                        | C++                      |
-| [[microbenchmark]]                                  | need mentors   |                                            |                          |
 | [[Segmentor3IsBack]]                                | need mentors   | A Cleynen, TD Hocking                      | C++                      |
-| [[data.table]]                                      | need mentors   |                                            | C                        |
 | [[Meucci Project]]                                  | need students  | [[https://github.com/erolbicero][E Biceroglu]], [[https://github.com/braverock][B Peterson]], [[https://github.com/ArdiaD][D Ardia]]           | C++, potentially jupyter |
 | [[SymEngine.R: Symbolic Computation in R]]          | potential students | Jialin Ma, Isuru Fernando,  Hans W Borchers                             | C                        |
 | [[PeakSegPipeline on CRAN]]                         | need students  | TD Hocking, G Rigaill                      | C++                      |
@@ -41,6 +34,13 @@ Students, please look for a project that interests you in the table below. Befor
 | [[Darwinazing biodiversity data in R]]              | need students  | [[https://github.com/tom-gu][Tomer Gueta]],  [[http://vijaybarve.net/][Vijay Barve]], [[http://ecologylab.net.technion.ac.il/][Yohay Carmel]]      |                |
 | [[Diagnostic statistics and visualization for quantile regression]] | have student | [[https://github.com/dicook][Di Cook]], [[https://github.com/kboudt][Kris Boudt]]| Fortran, C++ |
 | [[Firedata---The-Google-Firebase-Package][Firedata: Cloud Databases]]              | need students  | [[https://github.com/kohze][Robin Kohze]],  Samuel Schmidt     |                |
+| [[GPU data frame]]                                  | need mentors   |                                            | yes                      |
+| [[SPArse Modeling Sofware]]                         | need mentors   |                                            | C++                      |
+| [[Multi-task learning]]                             | need mentors   |                                            | C++                      |
+| [[Optimal Control]]                                  | need mentors   |                                            |                      |
+| [[Caffe deep neural networks]]                      | need mentors   |                                            | C++                      |
+| [[microbenchmark]]                                  | need mentors   |                                            |                          |
+| [[data.table]]                                      | need mentors   |                                            | C                        |
 
 Project ideas have a 'Status' column which describes the current status of mentor and student interest. 
 Project ideas where no student has yet contacted mentors should be listed as 'needs students'.  Project ideas where one or more potential students are communicating with mentors should have a status of 'potential student' or 'two[three,etc] potential students. You can still communicate your interest to mentors to apply to projects with status "potential student" -- that implies that there is another student who has already shown some capability for that project (see below for more details on how we evaluate applications). Projects that were proposed by a student should be marked as 'student proposed' -- note that student-proposed projects should not go into this table until qualified mentors have been identified and discussed with the organization admins, and that the student proposal will be evaluated against all other proposals received by the R organization. Projects that need to identify another mentor (e.g. to find a mentor with a specific skill, or from a different institution) should be marked with a status of 'need mentor' and the idea page should provide details in the 'Mentors' section.
