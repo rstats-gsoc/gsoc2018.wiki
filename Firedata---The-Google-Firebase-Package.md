@@ -1,5 +1,3 @@
-# Firedata - The Google Firebase Package
-
 Package Repo: https://github.com/Kohze/fireData
 
 ### Background
