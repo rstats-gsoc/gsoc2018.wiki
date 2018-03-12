@@ -166,6 +166,15 @@ Please get in touch with [[https://github.com/tdhock][Toby Dylan Hocking]]
 <guillem.rigaill@inra.fr> after completing at least one of the tests
 below.
 
+** FAQ
+
+*** in the FPOP algorithm should we record all C(\mu) (min cost function for k segments ending in \mu) for every possible \mu?
+
+Yes, C(mu) should be stored as a function, see [[https://link.springer.com/article/10.1007/s11222-016-9636-3][the FPOP paper]] for details.
+- for the square loss store a,b,c such that C(mu) = a mu^2 + b mu + c
+- for the Poisson loss store a,b,c such that C(mu) = a log(mu) + b mu + c
+
+
 ** Tests
 
 NOTE: this is a very difficult GSOC project, and so the ideal student really should do all tests below. If we can't find a student that can do all these tests, we should probably not fund this GSOC project.
