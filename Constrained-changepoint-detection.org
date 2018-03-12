@@ -168,11 +168,11 @@ below.
 
 ** FAQ
 
-*** in the FPOP algorithm should we record all C(\mu) (min cost function for k segments ending in \mu) for every possible \mu?
+*** in the FPOP algorithm should we record all C(\mu) for every possible \mu?
 
-Yes, C(\mu) should be stored using coefficients of a real-valued function, see [[https://link.springer.com/article/10.1007/s11222-016-9636-3][the FPOP paper]] for details.
-- for the square loss store a,b,c such that C(\mu) = a \mu^2 + b \mu + c.
-- for the Poisson loss store a,b,c such that C(\mu) = a log(\mu) + b \mu + c (in the code these are `Log`, `Linear`, `Constant` in the `PoissonLossPieceLog` class).
+Yes, C(\mu) should be stored for every possible \mu, using a list of coefficients and intervals representing a real-valued piecewise convex function, see [[https://link.springer.com/article/10.1007/s11222-016-9636-3][the FPOP paper]] for details.
+- for the square loss store a list of a,b,c such that C(\mu) = a \mu^2 + b \mu + c.
+- for the Poisson loss store a list of a,b,c such that C(\mu) = a log(\mu) + b \mu + c (in the code these are `Log`, `Linear`, `Constant` in [[https://github.com/tdhock/PeakSegOptimal/blob/master/src/funPieceListLog.h][the `PoissonLossPieceLog` class]]).
 
 
 ** Tests
