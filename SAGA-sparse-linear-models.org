@@ -69,4 +69,5 @@ Students, please post a link to your test results here.
   - [[https://github.com/jolars/gsoc18saga][Source code]]
 
 - Luofeng Liao
-  - [[https://github.com/Banana1530/SAGA/blob/master/Easy_solution.pdf][Solutiont to EASY (draft) ]]
+  - [[https://github.com/Banana1530/SAGA/blob/master/Easy_solution.pdf][Solution to EASY]]
+  - [[https://github.com/Banana1530/SAGA/blob/master/Hard.pdf][Solution to EASY]]
