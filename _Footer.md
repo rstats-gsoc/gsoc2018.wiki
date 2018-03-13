@@ -1,1 +1,1 @@
-Michal Sevcik - [tests](https://github.com/Miso-S/gsoc-R-2018)
+""
