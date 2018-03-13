@@ -70,4 +70,4 @@ Students, please post a link to your test results here.
 
 - Luofeng Liao
   - [[https://github.com/Banana1530/SAGA/blob/master/Easy_solution.pdf][Solution to EASY]]
-  - [[https://github.com/Banana1530/SAGA/blob/master/Hard.pdf][Solution to HARD]]
+  - [[https://github.com/Banana1530/SAGA/blob/master/Hard_solution.pdf][Solution to HARD]]
