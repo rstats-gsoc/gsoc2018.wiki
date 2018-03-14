@@ -73,3 +73,5 @@ Students, please post a link to your test results here.
 [Marlon E. Cobos test results](https://github.com/manubio13/Species-range-maps-in-R-test/blob/master/Marlon_E_Cobos_test.md)
 
 Michal Sevcik - [tests](https://github.com/Miso-S/gsoc-R-2018)
+
+Saanika Kulkarni- [Test Results](https://github.com/SaanikaKulkarni/Solutions-to-Species-Range-Maps-in-R)
