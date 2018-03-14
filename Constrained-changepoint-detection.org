@@ -177,9 +177,12 @@ Yes, C(\mu) should be stored for every possible \mu, using a list of coefficient
 *** the Medium test tells me to compare with `Segmentor3IsBack::Segmentor(model=1)'. But how can I specify penalty in Segmentor3IsBack?
 
 The penalty can not be directly specified, but you can compute the solution to the penalized (optimal partitioning) problem based on the result of `Segmentor3IsBack::Segmentor`, which computes the solution to the Segment Neighborhood problem (best model in 1, ..., K segments). The optimal partitioning problem is defined for any penalty \lambda\geq 0 as 
-- optimization in terms of segment mean m: min_{m \in R^n} \sum_{i=1}^n L(x_i-m_i)^2 + \lambda * \sum_{i=1}^{n-1} I(m_i != m_i+1) 
+- optimization in terms of segment mean m: min_{m \in R^n} \sum_{i=1}^n L(x_i, m_i) + \lambda * \sum_{i=1}^{n-1} I(m_i != m_i+1) 
 which is equivalent to
-- optimization in terms of number of segments k, given optimal segment means m_i^k (computed via Segmentor): min_{k \in 1, ..., n} \sum_{i=1}^n L(x_i-m_i^k) + \lambda * k
+- optimization in terms of number of segments k, given optimal segment means m_i^k (computed via Segmentor): min_{k \in 1, ..., n} \sum_{i=1}^n L(x_i, m_i^k) + \lambda * k
+where
+- x_i is the data
+- L is the loss function, square loss L(x, m)=(x-m)^2; Poisson loss  L(x, m)= m - x log(m).
 
 
 ** Tests
