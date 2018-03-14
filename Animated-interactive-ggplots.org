@@ -41,7 +41,7 @@ For even more related work see the [[http://cran.r-project.org/web/views/Graphic
 views on CRAN, and [[http://www.cs.ubc.ca/group/infovis/resources.shtml][Visualization design resources from the UBC InfoVis
 Group]].
 
-** GSOC 2018 coding project: animint2 on CRAN
+** GSOC 2018 coding project idea 1: animint2 on CRAN
 
 Currently animint2 depends on [[https://github.com/faizan-khan-iit/ggplot2/tree/validate-params][faizan-khan-iit/ggplot2@validate-params]],
 which is a fork of ggplot2 (the forked pacakge was re-named
@@ -61,6 +61,8 @@ animint2 in preparation for a CRAN submission:
   prefixed =a_= is for easy tab completion for all animint2 functions.
 - Run R CMD check --as-cran and eliminate all ERRORs and WARNINGs,
   then submit to CRAN at the end of GSOC.
+
+** GSOC 2018 coding project idea 2: additional features for animint2
 
 An ideal student project also will implement several new features to
 Animint, and also write some tests and documentation (vignette, web
@@ -95,6 +97,12 @@ page, [[http://kferris10.github.io/AnimintBlog/][blog]]). Some [[https://github.
 - Compute stats based on the current subset, e.g. [[http://dc-js.github.io/dc.js/crime/index.html][total homicides]],
   maybe animint syntax [[https://github.com/tdhock/animint/blob/master/inst/examples/stats.R][like this]].
 Any other ideas for improving Animint are welcome as well!
+
+** GSOC 2018 coding project idea 3: translate animint designer manual to animint2
+
+The best source of documentation for the original animint is the [[http://members.cbio.ensmp.fr/~thocking/animint-book/Ch02-ggplot2.html][Animint Designer Manual]]. The source code is in [[https://github.com/tdhock/animint-book][tdhock/animint-book]].
+
+However there is no equivalent reference for animint2. This GSOC project would be to translate the Animint Designer Manual to animint2 code, and create additional chapters to further document animint2 usage. For ideas for additional chapters you can look in [[https://github.com/tdhock/animint2/tree/master/tests/testthat][animint2/tests/testthat]] which is our set of test cases.
 
 ** Expected impact
 
