@@ -153,7 +153,8 @@ be selected.
 
 - Students, please post a link to your test results here.
 [[https://github.com/adrianblanco][Adrián Blanco]]
-- Easy test: [[http://bl.ocks.org/adrianblanco/raw/094bac48c6d2662da83ed66b780e8710/][Gapminder world poster with animint]]
+- Easy test: [[http://bl.ocks.org/adrianblanco/raw/094bac48c6d2662da83ed66b780e8710/][Gapminder world poster with animint]] / [[][Source code]]
+- Proposed test: [[http://bl.ocks.org/adrianblanco/raw/651c7ccbf17ae2384dc908936c48c8d5/][How French voted with animint2]] / [[][Source code]]
 [[https://github.com/vivekktiwari][Vivek Kumar]]
 - Easy Test Result: [[http://bl.ocks.org/vivekktiwari/raw/f84b0c0dd46e7583c07a3a041a670c87/][pseudo facebook data mapping (jitter) with animnint]]
 - Source Code: [[https://github.com/vivekktiwari/Animint-Examples/][Click Here]]
