@@ -12,7 +12,7 @@ We envision the following steps for this project:
 * Create examples using normal distribution, student-t distribution, and skew student-t assumptions for steps 1-4 of the Checklist
 * Complete documentation.
 2. Implementation:
-* Work with the GSoC mentor(s) and write core script functions, which will be used on the ARPM Lab scripts
+* Work with the GSoC mentor(s) and write core script functions, which will then be used on the ARPM Lab
 
 The project will be developed with https://www.rstudio.com/ and stored on https://github.com. In order to efficiently manage the development of the package, the various tasks and deadlines will be managed via https://asana.com/.
 
