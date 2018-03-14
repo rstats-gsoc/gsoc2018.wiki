@@ -36,7 +36,7 @@ A successful project will lead to a more stable, more feature complete package a
 ## Mentors 
 
 [Adam Johansen](http://go.warwick.ac.uk/amjohansen/) and 
-[Dirk Eddelbuettel](http://http://dirk.eddelbuettel.com/) 
+[Dirk Eddelbuettel](http://dirk.eddelbuettel.com/) 
 
 ## Tests 
 - Easy: install RcppSMC from CRAN and apply one or more of the example samplers to your own data set.
