@@ -36,7 +36,9 @@ Erol Biceroglu, Prof. Brian Peterson and Prof. Dr. David Ardia.
 
 ## Tests
 
-Applicants have to be able to show that they have:
+The official test for this project can be found [at this link](https://drive.google.com/file/d/0Bx2D7if2YYptOW1VLXp1bTBMOExZOFhtWWJ3UGhSd0FtUlJj/view?usp=sharing).
+
+In addition to the test above, applicants should demonstrate that they have:
 * A very good working knowledge of programming in R, (with the potential to use Rcpp and C++). 
 * A very good working knowledge of Roxygen for the documentation.
 * Familiarities with the construction of R packages.
@@ -44,11 +46,6 @@ Applicants have to be able to show that they have:
 * Good knowledge of Meucci's methods
 * Experience with multivariate statistics
 * Experience with GitHub
-
-Students should show their motivation by following the points below:
-* Easy: Reproduce all steps in ["The Checklist"](https://www.arpm.co/lab/checklist-executive-summary.html) for equities only, using a multivariate distribution and Minimum-Variance optimization.
-* Medium: Reproduce all steps in ["The Checklist"](https://www.arpm.co/lab/checklist-executive-summary.html) for equities **and bonds**, using marginal-distributions and a copula, as well as Minimum-Variance optimization or Minimum-CVaR optimization.
-* Hard: Reproduce all steps in ["The Checklist"](https://www.arpm.co/lab/checklist-executive-summary.html) for equities **bonds, and options**, using one of Meucci's innovations, such as [Entropy Pooling](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1213325).
 
 ## Solutions of tests
 
