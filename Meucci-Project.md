@@ -1,18 +1,32 @@
 ## Background
-Attilio Meucci runs an annual [Advanced Risk and Portfolio Management bootcamp](https://www.arpm.co/bootcamp/) in New York City. The bootcamp attracts academics and professionals within the industry, and over 6 intense days, topics and techniques in Risk Management and Portfolio Management are discussed in depth.  This project will help develop the core functions that underlie the R scripts on the [ARPM Lab](https://www.arpm.co/lab/).  The goal for this project is to enable the use of R code on the [ARPM Lab](https://www.arpm.co/lab/) by taking existing scripts, and potentially code in other languages, and then writing or converting them into R.
+[ARPM](https://www.arpm.co) is an education firm founded in 2010 by Attilio Meucci. 
+ARPM teaches the [ARPM Bootcamp](https://www.arpm.co/bootcamp/), a 6-day, 500+ people onsite (NYC)/online course and networking experience which consolidates portfolio managers’ and risk managers’ expertise into a rigorous quantitative framework
+Over the past years, ARPM has built the [ARPM Lab](https://www.arpm.co/lab/), an online e-learning platform that contains theory, case studies, simulation clips, toy examples, summary slides, video lectures,  code (Python/MATLAB), documentation, exercises, and more.
+
+The goal for this project is to convert the Python functions currently in the ARPM Lab into R, with particular attention to two parts:
+* The “Checklist” (10-step approach for integrated quantitative risk and portfolio management) 
+* Factor Models and Learning (Multivariate statistics and machine learning for finance)
+
+Students engaged in this project will obtain a deep understanding of
+i) Data science for finance
+ii) Quantitative risk management
+iii) Quantitative portfolio management across asset management, insurance, and banking.
+
 
 ## Related work
 
-This project takes its inspiration from previous GSoC projects in 2012, 2013 and 2014, as well as the new interactive [ARPM Lab](https://www.arpm.co/lab/).  Meucci's innovations include Entropy Pooling (technique for fully flexible portfolio construction), Factors on Demand (on-the-fly factor model for optimal hedging), Effective Number of Bets (entropy-eigenvalue statistic for diversification management), Fully Flexible Probabilities (technique for on-the-fly stress-test and estimation without re-pricing), and Copula-Marginal Algorithm (algorithm to generate panic copulas). The development version of the functions backing the [ARPM Lab](https://www.arpm.co/lab/) scripts is available at https://github.com/R-Finance/Meucci.
+This project takes its inspiration from previous GSoC projects in 2012, 2013 and 2014, as well as the new interactive [ARPM Lab](https://www.arpm.co/lab/).
+
+Meucci's innovations include Entropy Pooling (technique for fully flexible portfolio construction), Factors on Demand (on-the-fly factor model for optimal hedging), Effective Number of Bets (entropy-eigenvalue statistic for diversification management), Fully Flexible Probabilities (technique for on-the-fly stress-test and estimation without re-pricing), and Copula-Marginal Algorithm (algorithm to generate panic copulas).
+
+The development version of the functions backing the [ARPM Lab](https://www.arpm.co/lab/) scripts is available at https://github.com/R-Finance/Meucci.
 
 We envision the following steps for this project:
 
-1. Review:
-* Familiarization with the theory. 
-* Create examples using normal distribution, student-t distribution, and skew student-t assumptions for steps 1-4 of the Checklist
-* Complete documentation.
-2. Implementation:
-* Work with the GSoC mentor(s) and write core script functions, which will then be used on the ARPM Lab
+* Familiarization with the theory of a topic
+* Work with the GSoC mentor(s) to lay out the script for that topic
+* Write core script functions, which will then be used on the ARPM Lab
+* Complete minimal documentation
 
 The project will be developed with https://www.rstudio.com/ and stored on https://github.com. In order to efficiently manage the development of the package, the various tasks and deadlines will be managed via https://asana.com/.
 
@@ -25,13 +39,11 @@ Erol Biceroglu, Prof. Brian Peterson and Prof. Dr. David Ardia.
 Applicants have to be able to show that they have:
 * A very good working knowledge of programming in R, (with the potential to use Rcpp and C++). 
 * A very good working knowledge of Roxygen for the documentation.
-* A very good working knowledge of knitr/LaTeX for the vignette.
 * Familiarities with the construction of R packages.
 * Good coding standards (Google’s C++ and R style guide).
-* Good knowledge of Meucci's method and familiarity with "The Checklist" (formerly "The Prayer")
-* Experience with Risk Management and Portfolio Optimization
-* Experience with [PerformanceAnalytics](https://github.com/braverock/PerformanceAnalytics) and [PortfolioAnalytics](https://github.com/braverock/PortfolioAnalytics) packages
-* Experience with GitHub.
+* Good knowledge of Meucci's methods
+* Experience with multivariate statistics
+* Experience with GitHub
 
 Students should show their motivation by following the points below:
 * Easy: Reproduce all steps in ["The Checklist"](https://www.arpm.co/lab/checklist-executive-summary.html) for equities only, using a multivariate distribution and Minimum-Variance optimization.
