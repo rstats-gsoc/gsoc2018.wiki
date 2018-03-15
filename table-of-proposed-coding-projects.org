@@ -9,6 +9,7 @@ Students, please look for a project that interests you in the table below. Befor
 | [[https://github.com/rstats-gsoc/gsoc2018/wiki/sentometrics][sentometrics]] | student proposed | [[https://github.com/ArdiaD][D Ardia]], [[https://github.com/keblu][K Bluteau]], [[https://github.com/kboudt][K Boudt]] | C++ |
 | [[https://github.com/rstats-gsoc/gsoc2018/wiki/rTrawl:-trawl-processes-in-R][rTrawl]] | student proposed | [[https://github.com/braverock][B Peterson]], [[https://github.com/kboudt][K Boudt]] | C |
 | [[https://github.com/rstats-gsoc/gsoc2018/wiki/changepoint.online][Online changepoint detection]] | need students | Rebecca Killick, David Matteson | C |
+| [[Standard Errors for Performance and Risk][StandardErrors]] | need students | Doug Martin, Xin Chen,[[https://github.com/braverock][Brian Peterson]],  | C |
 | [[Animated interactive ggplots]]                    | need students  | TD Hocking, F Khan                         | JavaScript               |
 | [[Complex space time]]                              | need students  | Laura Sangalli, Luca Formaggia, Eardi Lila | R, C++                   |
 | [[Multi-Armed-Bandit]]                              | need students  | Wei Qian, Nathaniel Helwig                 | R, C++                   |
