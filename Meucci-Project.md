@@ -1,6 +1,6 @@
 ## Background
 [ARPM](https://www.arpm.co) is an education firm founded in 2010 by Attilio Meucci. 
-ARPM teaches the [ARPM Bootcamp](https://www.arpm.co/bootcamp/), a 6-day, 500+ people onsite (NYC)/online course and networking experience which consolidates portfolio managers’ and risk managers’ expertise into a rigorous quantitative framework
+ARPM teaches the [ARPM Bootcamp](https://www.arpm.co/bootcamp/), a 6-day, 500+ people onsite (NYC)/online course and networking experience which consolidates portfolio managers’ and risk managers’ expertise into a rigorous quantitative framework.
 Over the past years, ARPM has built the [ARPM Lab](https://www.arpm.co/lab/), an online e-learning platform that contains theory, case studies, simulation clips, toy examples, summary slides, video lectures,  code (Python/MATLAB), documentation, exercises, and more.
 
 The goal for this project is to convert the Python functions currently in the ARPM Lab into R, with particular attention to two parts:
