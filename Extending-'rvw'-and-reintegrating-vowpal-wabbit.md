@@ -17,14 +17,14 @@ Possible goals
 
 ### Expected impact
 
-Machine Learning is a very important (and, dare we say, _hot_) topic. Vowpal Wabbit is an established _high-erformance_ backend with many interesting features, and the focus of ongoing research.  A tighter coupling to R would be very welcome
+Machine Learning is a very important (and, dare we say, _hot_) topic. Vowpal Wabbit is an established _high-performance_ backend with many interesting features, and the focus of ongoing research.  A tighter coupling to R would be very welcome.
 
 ### Mentors
 
 Students, please contact mentors below after completing at least one
 of the tests below.
 
-- Dirk Eddelbuettel <edd@debian.org> is involced with the two R packages mentioned above, and then some including Rcpp.
+- Dirk Eddelbuettel <edd@debian.org> is involved with the two R packages mentioned above, and then some including Rcpp.
 - James Balamuta <james.balamuta@gmail.com> is graduate student and expert in R, Rcpp, and lots of other things.
 
 ### Tests
