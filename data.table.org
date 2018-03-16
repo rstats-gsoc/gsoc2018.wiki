@@ -45,7 +45,7 @@ Three ideas about ways you could help:
 3. write some tests for the GSOC project page. These are coding challenges that a student should be able to complete, in order to demonstrate their coding skills to you. The harder the tests you write, the easier it will be for you to choose the right student for the job. For examples see tests from other projects from previous years, e.g
 #+END_QUOTE
 
-Matt's reply
+Matt's reply :
 #+BEGIN_QUOTE
 Those 3 bullets are actually themselves very time consuming.  data.table has 559 open issues, 1536 closed.
 
