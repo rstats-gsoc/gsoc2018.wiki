@@ -50,6 +50,7 @@ In addition to the test above, applicants should demonstrate that they have:
 ## Solutions of tests
 
 Students, please post a link to your test results here.
+https://github.com/zhzhzoo/meucci-test
 
 ## References
 
