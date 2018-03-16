@@ -53,3 +53,10 @@ If a student can look at what exists already, define their own tests and really 
 #+END_QUOTE
 
 If any student shows the initiative to look at the project, search the project and discussions about it, and pick something off to work on that interests them,  I'll consider mentoring them. That's the test.
+
+It would be easier for me if a student approached and said something like : 
+
+-  "I want to do some serous C at low level". I could then propose something there.  
+-  "I want to write a paper". Then I could suggest writing about data.table code that hasn't been written about before.
+-  "I want to close 100 issues, one per day".  Then maybe I could pick the ones where that might be possible.
+-  or anything else like that
