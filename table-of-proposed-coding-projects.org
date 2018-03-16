@@ -41,7 +41,6 @@ Students, please look for a project that interests you in the table below. Befor
 | [[Multi-task learning]]                             | need mentors   |                                            | C++                      |
 | [[Optimal Control]]                                  | need mentors   |                                            |                      |
 | [[Caffe deep neural networks]]                      | need mentors   |                                            | C++                      |
-| [[microbenchmark]]                                  | need mentors   |                                            |                          |
 | [[data.table]]                                      | need mentors   |                                            | C                        |
 
 
