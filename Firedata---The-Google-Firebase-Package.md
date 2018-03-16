@@ -68,3 +68,4 @@ Add examples of the package use to the Rd files in the following format
 
 Students, please post a link to your test results here.
 
+Jiasheng Zhu (easy and medium implemented:) https://github.com/19hourz/gsoc2018
