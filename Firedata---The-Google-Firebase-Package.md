@@ -12,7 +12,7 @@ Firedata is with its API connection to Google Firebase is unique in the ease of 
 
 Firedata is currently the only package in the R space enables such projects. Other than that the R universe offers bigQuery and other cloud database packages, but none of them enables models for secure user registration/login/maintenance. 
 
-** Details of your coding project
+### Details of your coding project
 
 The specific Impact of this GSOC application is to bring the Firedata package to the newest standards and developments Google Firebase introduced the last month. Among those changes are the handling of https requests the move towards streaming connections, but also the newly introduced data structure of cloudstore (in replacement of the realtime database). 
 
