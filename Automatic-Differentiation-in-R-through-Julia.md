@@ -32,6 +32,10 @@ in R like [`JuliaCall`](https://github.com/Non-Contradiction/JuliaCall).
   and the functionality is not complete.
 * R package [`nlsr`](https://cran.r-project.org/web/packages/nlsr/index.html)
   which is a nonlinear least squares problems with some symbolic derivative features.
+* From Perry de Valpine of Berkeley, we have learned that there is development in the
+  Nimble project (https://r-nimble.org/) to incorporate AD via C++. Similar capability
+  was in the AD Model Builder software, as described by Ben Bolker in
+  https://cran.r-project.org/web/packages/R2admb/vignettes/R2admb.pdf.
 
 ## Details of the coding project
 TODO
