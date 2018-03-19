@@ -2,8 +2,8 @@
 
 ## Background
 
-Automatic differentiation (AD) is a set of techniques to calculate the derivatives automatically.
-It generally outperform non-AD methods like symbolic differentiation and numerical approximation
+Automatic differentiation (AD) is a set of techniques to calculate derivatives automatically.
+It generally outperforms non-AD methods like symbolic differentiation and numerical approximation
 in speed or/and accuracy.
 It has important applications in many fields, like optimization, machine learning,
 Bayesian statistics and differential equations.
