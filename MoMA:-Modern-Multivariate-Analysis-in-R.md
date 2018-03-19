@@ -185,6 +185,8 @@ check` without any `WARNING(s)` or `ERROR(s)`.
 
 [Solution](https://github.com/alexpghayes/gsoc_moma_application/) - [Alex Hayes](https://github.com/alexpghayes/)
 
+[Solution](https://github.com/Banana1530/MoMA/blob/master/SFPCS.pdf) - Luofeng Liao
+
 ## Coding Milestones
 
 ### Community Bonding Period
