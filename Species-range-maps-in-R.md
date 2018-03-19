@@ -77,3 +77,5 @@ Michal Sevcik - [tests](https://github.com/Miso-S/gsoc-R-2018)
 Saanika Kulkarni- [Test Results](https://github.com/SaanikaKulkarni/Solutions-to-Species-Range-Maps-in-R)
 
 Neetu Shah - [Test Result](https://github.com/Neetu111/Species-Range-Maps-in-R)
+
+Ignasi Montero Serra [Test] https://github.com/monteroserra/Species-Distribution-Ranges
