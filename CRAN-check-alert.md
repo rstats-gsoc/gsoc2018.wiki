@@ -22,8 +22,10 @@ This project will provide interested package maintainers with updates when the s
 
 Students, please contact mentors below after completing at least one of the tests below.
 
-- [Joshua Ulrich](https://about.me/joshuaulrich) (co-)author and maintainer of several R packages (quantmod, xts, microbenchmark). R mentor for GSoC 2012-2017.
+- [Joshua Ulrich](https://github.com/joshuaulrich) (co-)author and maintainer of several R packages (quantmod, xts, microbenchmark). R mentor for GSoC 2012-2017.
 
 ## Tests
 
 Students, please do one or more of the following tests before contacting the mentors above.
+
+## Solutions of tests
