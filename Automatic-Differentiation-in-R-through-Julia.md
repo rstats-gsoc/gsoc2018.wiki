@@ -74,7 +74,7 @@ The project is expected to lead to an R wrapper for `Julia`'s AD packages
 
 Erin Hodgess
 
-John Nash
+John Nash is retired Professor of Management in the Telfer School of Management, University of Ottawa. He has worked for approximately half a century in numerical methods for linear algebra and function minimization, in particular with R. See 'optim()' and packages such as optimx, Rvmmin, Rtnmin, Rcgmin, lbfgsb3 and nlsr. However, he also has been active in trying to simplify and unify access to the tools R makes available, that is, the navigation of the package space.
 
 ## Tests
 
