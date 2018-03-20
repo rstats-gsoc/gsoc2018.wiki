@@ -46,6 +46,7 @@ In addition to the test above, applicants should demonstrate that they have:
 * Good knowledge of Meucci's methods
 * Experience with multivariate statistics
 * Experience with GitHub
+* code for the ARPM package will be released under the [Affero Gnu Public License](https://www.gnu.org/licenses/agpl-3.0.en.html)
 
 ## Solutions of tests
 
