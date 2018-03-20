@@ -32,7 +32,7 @@ The project will be developed with https://www.rstudio.com/ and stored on https:
 
 ## Mentors
 
-Erol Biceroglu, Prof. Brian Peterson and Prof. Dr. David Ardia.
+Erol Biceroglu, Prof. Brian Peterson, Prof. Dr. David Ardia, and Prof. Dr. Attilio Meucci.
 
 ## Tests
 
