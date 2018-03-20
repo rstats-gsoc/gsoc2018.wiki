@@ -18,7 +18,7 @@ Students, please look for a project that interests you in the table below. Befor
 | [[Constrained changepoint detection]]               | need students  | TD Hocking, G Rigaill                      | C++                      |
 | [[Max margin interval trees]]                       | need students  | A Drouin, T Hothorn                        | C++                      |
 | [[Segmentor3IsBack]]                                | need mentors   | A Cleynen, TD Hocking                      | C++                      |
-| [[Meucci Project]]                                  | need students  | [[https://github.com/erolbicero][E Biceroglu]], [[https://github.com/braverock][B Peterson]], [[https://github.com/ArdiaD][D Ardia]]           | C++, potentially jupyter |
+| [[Advanced Risk and Portfolio Management (ARPM) Meucci Project]]                                  | need students  | [[https://github.com/erolbicero][E Biceroglu]], [[https://github.com/braverock][B Peterson]], [[https://github.com/ArdiaD][D Ardia]]           | C++, potentially jupyter |
 | [[SymEngine.R: Symbolic Computation in R]]          | potential students | Jialin Ma, Isuru Fernando,  Hans W Borchers                             | C                        |
 | [[PeakSegPipeline on CRAN]]                         | need students  | TD Hocking, G Rigaill                      | C++                      |
 | [[Self-Organizing-Maps-(SOM)]]                            | potential students  | [[http://www.nathalievilla.org][Nathalie Villa-Vialaneix]] and Madalina Olteanu                  | C++                      |
