@@ -25,6 +25,9 @@ Enriching DwC data (i.e. accurately joining external data) can greatly boost dat
 ### R based Kurator actors:
 Following a communication with the Kurator development team, we will explore the development of R actors (functions), that hopefully, will be seemingly integrated into the kurator infrastructure. Handling some Java and Python code will be required. 
 
+###  Getting to know your data:
+When answering any research questions using biodiversity occurrence data, first step is to download the data, usually obtained from an aggregator like GBIF. Once the data is downloaded, developing a good understanding of it’s strengths and gaps is crucial before planning and executing any data analysis. Summarizing key data fields and identifying biases in the data, is a good foundation.The development of this module would harness the ability of R user to graphically visualize and analyze complex biodiversity datasets. The primary challenges are (i) developing an impressive and useful, yet general template for summarizing biodiversity data (e.g. [1](https://doi.org/10.1093/bioinformatics/btw333), [2](http://iphylo.blogspot.co.il/2014/06/visual-analysis-of-gbif-data.html), [3](https://bdj.pensoft.net/article/5063/)); (ii) Identifying and implementing key techniques for identifying common biases in species occurrence data (e.g. [1](https://bdj.pensoft.net/article/5361/), [2](https://devpost.com/software/sampbias-7cigz5), [3](https://devpost.com/software/biogeobias)). 
+
 ## Expected impact
 
 Improving the quality of biodiversity research, in some measure, is based on improving user-level data cleaning tools and skills. Adopting a more comprehensive approach for incorporating data cleaning as part of data analysis will not only improve the quality of biodiversity data, but will impose a more appropriate usage of such data.
