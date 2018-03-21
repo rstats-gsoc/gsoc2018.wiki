@@ -8,9 +8,6 @@ In recent years, various R packages dealing with biodiversity data and specifica
 
 ## Details of your coding project
 
-###  Getting to know your data:
-When answering any research questions using biodiversity occurrence data, first step is to download the data, usually obtained from an aggregator like GBIF. Once the data is downloaded, developing a good understanding of it’s strengths and gaps is crucial before planning and executing any data analysis. Summarizing key data fields and identifying biases in the data, is a good foundation.The development of this module would harness the ability of R user to graphically visualize and analyze complex biodiversity datasets. The primary challenges are (i) developing an impressive and useful, yet general template for summarizing biodiversity data (e.g. [1](https://doi.org/10.1093/bioinformatics/btw333), [2](http://iphylo.blogspot.co.il/2014/06/visual-analysis-of-gbif-data.html), [3](https://bdj.pensoft.net/article/5063/)); (ii) Identifying and implementing key techniques for identifying common biases in species occurrence data (e.g. [1](https://bdj.pensoft.net/article/5361/), [2](https://devpost.com/software/sampbias-7cigz5), [3](https://devpost.com/software/biogeobias)). 
-
 ### Advancing outlier analysis:
 Identifying spatial, temporal, and environmental outliers can single out erroneous records. However, identifying an outlier is a subjective exercise, and not all outliers are errors. Various statistical methods and techniques will be evaluated based on virtual species and real species occurrence data. An environment for algorithm performance assessment and characterization will be established. 
 
