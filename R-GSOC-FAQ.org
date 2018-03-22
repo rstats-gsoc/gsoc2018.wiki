@@ -76,4 +76,32 @@ mentors (as well as students) via the [[https://groups.google.com/forum/#!forum/
 
 ** Can there be more than one student per R package?
 
-There can certainly be more than one student per R package, as long as the students are working on different aspects of the package, and that this is clearly reflected in their project proposals. However, if there is a lack of slots available from Google, we will prefer to allocate them 1 for each R package. In that case, mentors may have to make a choice between two (or more) good students.
+Short answer: There can certainly be more than one student per R package, as long as the students are working on different aspects of the package, and that this is clearly reflected in their project proposals. However, if there is a lack of slots available from Google, we will prefer to allocate them 1 for each R package. In that case, mentors may have to make a choice between two (or more) good students.
+
+Long answer: 'maybe'.  R GSoC has occasionally split projects into
+two.
+
+There are a few caveats to this possibility.
+
+The first is that running two related projects is a *lot* of work.  I'd
+rather see a cooperating team of four mentors who are all engaged than
+two or three.  e.g. see how Vijay Barve and his co-mentors structure
+many related or semi-related proposals.
+
+The second is that according to Google program rules, the projects must
+be independent, and cannot have dependencies where the slow delivery,
+poor quality, or failure of one student would lead to difficulties for
+a second student.
+
+The third is that the proposals must be sufficiently different.  Google
+ rules allow two students to work on the same idea, creating
+independent and 'competing' solutions to the same feature set.  R GSoC
+has traditionally not allowed this, though it has been requested a
+couple of times.
+
+Finally, and probably most important:  We need to have enough slots
+awarded to R GSoC by Google.  Your 'second' slot, if you get one, will
+be at the back of the line among qualified applications for *other*
+ideas/projects. Admins will prefer
+other projects over your second project if there is a shortage of
+slots.
