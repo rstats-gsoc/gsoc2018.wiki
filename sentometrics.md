@@ -5,7 +5,7 @@ At first, the **sentometrics** package needs to be glued more closely to the pro
 
 A second extension entails improving the speed and breadth of the textual sentiment computation. Computing sentiment of many texts for many documents is a cumbersome task. Most of the text mining packages offer a way to calculate sentiment, but two problems persist: it is often not straightforward (multiple manipulations are required), and none of the implementations is optimized for speed in a lower-level programming language. This means, an **Rcpp** implementation of the textual sentiment calculation would count as a clear contribution. Furthermore, there is a considerable degree of flexibility in how to compute sentiment hardly accounted for in any R package. The current sentiment calculation in **sentometrics** takes a lexicon-based approach and considers several options in terms of document-level aggregation. To go further, it needs (i) an improved integration of linguistic complexities (such as valence shifters and n-grams) in the lexicon-based approach, and (ii) a way to train and apply machine learning sentiment classifiers. 
 
-Thirdly, the modelling component of the package has to be expanded. Sparse regression is useful in many setups, but not in all. An easy interface needs to be added for simple linear and logistic regression, univariate and cross-correlation sentiment time series analysis, optimization tools across textual sentiment dimensions (features, aggregation options and computation methods) for specific objective functions, and ensemble machine learning algorithms.
+Thirdly, the modelling component of the package has to be expanded. Sparse regression is useful in many setups, but not in all. An easy interface needs to be added for simple linear and logistic regression, univaseriate and cross-correlation sentiment time series analysis, optimization tools across textual sentiment dimensions (features, aggregation options and computation methods) for specific objective functions, and ensemble machine learning algorithms.
 
 The reference to the current vignette: Ardia, Bluteau, Borms, and Boudt, "The R Package Sentometrics to Compute, Aggregate and Predict with Textual Sentiment" (November 9, 2017). Available at SSRN: https://ssrn.com/abstract=3067734.
 
@@ -31,7 +31,7 @@ The _second_ aspect is to speed up the current sentiment analysis calculation an
 The implementations should account for proper parallelization and memory management.
 
 The _third_ aspect is the addition of relevant econometric tools which integrate textual sentiment time series. This has to cover:
-1. A simple interface to non-sparse linear and logistic models, using the **lm** and **glm** packages (or faster **Rcpp** counterparts);
+1. A simple interface to non-sparse linear and logistic models, using the _lm()_ and _glm()_ functions (or faster **Rcpp** counterparts);
 2. ARIMA-type analysis of the many sentiment time series, as well as correlation analysis of the time series, to more easily uncover relationships within the sentiment;
 3. Quadratic and non-quadratic optimizers to link the prediction of a response variable with specific constraints or optimization objectives on the sentiment time series, using the **quadprog** and **Rdonlp2** packages.
 4. Prediction based on ensemble machine learning algorithms, such as random forest. 
