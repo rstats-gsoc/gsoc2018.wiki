@@ -19,7 +19,7 @@ cytobands, showing annotations along the chromosomes, showing position mapping
 (e.g. homology) between different chromosomes, etc. See the [[https://eweitz.github.io/ideogram/][live examples]].
 
 There is already a simple R interface to the Ideogram.js library at
-[[https://github.com/eweitz/ideogram/tree/master/examples/r][wangtulao/ideogRam]] as a proof of concept. The main purpose of this project is to
+[[https://github.com/eweitz/ideogram/tree/master/examples/r][freestatman/ideogRam]] as a proof of concept. The main purpose of this project is to
 improve this interface and integrate it with bioconductor infrastructures (e.g.
 to support S4 classes like GRanges as annotation data).
 
@@ -83,7 +83,7 @@ contacting the mentors above.
    visualizations of chromosomes. Explore their options and usages.
    
 2. Try to reproduce one or more [[https://eweitz.github.io/ideogram/][examples]] of Ideogram.js using JavaScript, and then
-   using the [[https://github.com/wangtulao/ideogRam][ideogRam]] R package.
+   using the [[https://github.com/freestatman/ideogRam][ideogRam]] R package.
 
 3. Try to follow the [[http://www.htmlwidgets.org/develop_intro.html][vignette]] of htmlwidgets or [[https://github.com/FrissAnalytics/shinyJsTutorials][this tutorial]] to create a simple
    htmlwidget package. This is to help you get somehow familiar with htmlwidget package
