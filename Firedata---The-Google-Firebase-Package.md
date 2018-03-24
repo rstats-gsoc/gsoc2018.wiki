@@ -14,7 +14,7 @@ Firedata is currently the only package in the R space enables such projects. Oth
 
 ### Details of your coding project
 
-The specific Impact of this GSOC application is to bring the Firedata package to the newest standards and developments Google Firebase introduced the last month. Among those changes are the handling of https requests the move towards streaming connections, but also the newly introduced data structure of cloudstore (in replacement of the realtime database). 
+The specific Impact of this GSOC application is to bring the Firedata package to the newest standards and developments Google Firebase introduced the last month. Among those changes are the handling of https requests the move towards streaming connections, but also the newly introduced data structure of Cloud Firestore (in replacement of the realtime database). 
 
 ### Expected impact
 
