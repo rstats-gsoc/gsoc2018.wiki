@@ -1,5 +1,7 @@
 rOceans: an R Package for integrating trends in biodiversity, human stressors and protected areas for the conservation of the global oceans
 
+Proposed by Ignasi Montero-Serra [personal website](mmonteroserra.wordpress.com)
+
 # Background
 The current availability of large ecological datasets and the fast development of computational tools to have fostered the testing and development of theory at broad spatial and temporal scales. The interest on macroecology and biodiversity conservation has rapidly increased in the era of big data, but tools are still required allow integration of massive amounts of data accessible to a growing community of scientists using R for their data analyses. 
 
