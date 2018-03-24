@@ -63,7 +63,7 @@ Applicants have to be able to show that they have:
 * Good coding standards (Google's C++ and R style guide).
 
 Students should show their motivation by following the points below:
-* Easy: Load the **sentometrics** package, create a corpus with a set of self-collected texts, add several features, construct a few sentiment measures and plot the results;
+* Easy: Load the **sentometrics** package, create a corpus with a set of self-collected texts, add several features, construct a few sentiment measures and plot the results.
 * Medium: Take the built-in corpus from the **sentometrics** package and apply a topic model to it using one of the existing text mining packages. Report on the methodology chosen, the parameters you had to deal with and the topics obtained. 
 * Hard: Write a simple textual sentiment calculator in **Rcpp**, possibly based on the C implementation for the same purpose in the **meanr** package.
 
