@@ -16,13 +16,14 @@ A secondary goal is to implement a user-friendly Shiny R app that will easily al
 Despite the exponential growth in global patterns of biodiversity and potential threats from climate change and other stressors, currently, no open source code is available that allows for easy explorations of the potential implications of different conservation strategies in marine ecosystems. Hence, conservation scientists, NGOs and policy-makers, professors and students wanting to explore this crucial aspect will have a reliable, comprehensible R package as well as a friendly-user R Shiny app. This will lower the entry barrier, facilitating advancements in the field.
 
 # Mentors
-1. Vijay Barve, is a postdoc at the Florida Museum of Natural History. He is an expert on bioinformatics and biodiversity and has contributed to several R packages including rgbif and bdvist (see http://vijaybarve.net/r-proj.html)
-
-1. Narayani Barve is a postdoc at the University of Florida. She is an expert on spatial analysis of biodiversity and Niche Envelope Models (https://eeb.ku.edu/narayani-barve)
-
 1. Katherine A. Kaplan, University of California at Davis. Dr. Kaplan is an expert on R coding and spatial analyses to assess marine protected areas performance and population modeling. She has developed the R package “MPApopulationmodels” and an R Shiny App (https://github.com/katherinekaplan/MPApopulationmodels). 
 
-1. Eneko Aspillaga, is a postdoc at the University of Barcelona and is an expert on R coding for spatial analyses in R. He has developed an R package that will be soon released providing novel methods to compute fish home ranges in three-dimensions (https://github.com/aspillaga). 
+2. Eneko Aspillaga, is a postdoc at the University of Barcelona and is an expert on R coding for spatial analyses in R. He has developed an R package that will be soon released providing novel methods to compute fish home ranges in three-dimensions (https://github.com/aspillaga). 
+
+3. Vijay Barve, is a postdoc at the Florida Museum of Natural History. He is an expert on bioinformatics and biodiversity and has contributed to several R packages including rgbif and bdvist (see http://vijaybarve.net/r-proj.html)
+
+4. Narayani Barve is a postdoc at the University of Florida. She is an expert on spatial analysis of biodiversity and Niche Envelope Models (https://eeb.ku.edu/narayani-barve)
+
 
 # Tests
 • Easy: something that any useR should be able to do, e.g. download some existing package listed in the Related Work, and run it on some example data.
