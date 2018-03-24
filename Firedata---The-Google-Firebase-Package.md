@@ -67,3 +67,7 @@ Add examples of the package use to the Rd files in the following format
 ### Solutions of tests
 
 Jiasheng Zhu: https://github.com/19hourz/gsoc2018
+
+Paul Spende: 
+* https://github.com/paulsp94/fireData (implemented examples for the functions)
+* https://gist.github.com/paulsp94/9e30ef7a90caa49fad0e603b12c9bb58 (Tests and Outputs)
