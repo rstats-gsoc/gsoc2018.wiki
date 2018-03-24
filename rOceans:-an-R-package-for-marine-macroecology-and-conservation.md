@@ -32,5 +32,7 @@ Despite the exponential growth in global patterns of biodiversity and potential 
 • Medium: something a bit more complicated. You can encourage students to write a script or some functions that show their R coding abilities.
 • Hard: Can the student write a package with Rd files, tests, and vignettes? If your package interfaces with non-R code, can the student write in that other language?
 Solutions of tests
-Easy: https://github.com/monteroserra/Species-Distribution-Ranges
-Medium & Hard: https://github.com/monteroserra/Species-Distribution-Ranges/blob/master/Functions%20to%20Download_Filter_Check_Distributions_and_Compute_Ranges_Multiple_Spcies_Test.r
+
+Easy: [Convex Hull](https://github.com/monteroserra/Species-Distribution-Ranges)
+
+Medium & Hard: [R Function for Multiple Spcies Range Calculations ](https://github.com/monteroserra/Species-Distribution-Ranges/blob/master/Functions%20to%20Download_Filter_Check_Distributions_and_Compute_Ranges_Multiple_Spcies_Test.r)
