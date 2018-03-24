@@ -70,5 +70,6 @@ Jiasheng Zhu:
 * https://github.com/19hourz/gsoc2018
 
 Paul Spende: 
-* https://github.com/paulsp94/fireData (implemented examples for the functions)
+* https://github.com/paulsp94/fireData/commit/e2c18877d3abaa1e62e970810e786e2f7253cb12 
+(implemented .RD examples for the functions)
 * https://gist.github.com/paulsp94/9e30ef7a90caa49fad0e603b12c9bb58 (Tests and Outputs)
