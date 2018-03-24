@@ -60,6 +60,8 @@ contacting the mentors above.
 
 Students, please post a link to your test results here.
 
+Haoming Jiang: [Github Link](https://github.com/HMJiangGatech/GSOC2018DOC)
+
 ## References
 [1]Jerome Friedman, Trevor Hastie and Rob Tibshirani. "glasso: Graphical lasso- estimation of Gaussian graphical models." R package version 1.8 (2014)  
 [2] Hsieh, Cho-Jui, et al. "BIG & QUIC: Sparse inverse covariance estimation for a million variables." Advances in Neural Information Processing Systems, 2013.  
