@@ -39,14 +39,14 @@ in R like [`JuliaCall`](https://github.com/Non-Contradiction/JuliaCall).
 
 ## Details of the coding project
 The project is going to wrap the [differentiation api of `ForwardDiff.jl`](http://www.juliadiff.org/ForwardDiff.jl/stable/user/api.html)
-and the [api of `ReverseDiff.jl`](http://www.juliadiff.org/ReverseDiff.jl/api/) to do AD for native `R` functions and some `Rcpp` functions in an `R` package `ADrjl`, which means automatic differentiation in `R` through `Julia`.
+and the [api of `ReverseDiff.jl`](http://www.juliadiff.org/ReverseDiff.jl/api/) to do AD for native `R` functions and some `Rcpp` functions in an `R` package `ADjlr`, which means automatic differentiation in `R` through `Julia`.
 
-The package `ADrjl` should provide an easy-to-use and well-documented user interface.
+The package `ADjlr` should provide an easy-to-use and well-documented user interface.
 A good example is the package `numDeriv`, which is already widely used in optimization to provide derivative information like gradient by `numDeriv::grad`, hessian by `numDeriv::hessian` and jacobian by `numDeriv::jacobian`.
 The usage of these three functions in `numDeriv` are consistent with each other,
 so users can use the functions easily.
 Another good example is the package [`optextras`]( https://CRAN.R-project.org/package=optextras), which provides a consistent and easy-to-use interface to apply and check derivatives for optimization.
-The package `ADrjl` should provide an interface similar to other well-established packages to allow for easier usage, comparison and improvement of the tools.
+The package `ADjlr` should provide an interface similar to other well-established packages to allow for easier usage, comparison and improvement of the tools.
 
 ### Testing
 Since one of the most important goal of this project is to ensure the correctness of
