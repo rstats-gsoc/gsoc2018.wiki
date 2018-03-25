@@ -9,22 +9,22 @@ Currently, the undirected graphical model packages are also lack of inference mo
 
 For nonparametric regression models, the current solver is based on the proximal gradient method, which is not efficient. Our preliminary simulation shows that the proximal newton method with blockwise coordinate descent can accelerate the algorithm compared with the first order counterparts. Furthermore, we aim to incorporate the current with functional penalties which enjoys great statistical properties.
 
-The new solvers and new modules will be integrated into two existing popular packages: *huge: High-dimensional Undirected Graph Estimation* and *SAM: Sparse Additive Modeling*
+The new solvers and new modules will be integrated into two existing popular packages: *HUGE: High-dimensional Undirected Graph Estimation* and *SAM: Sparse Additive Modeling*
 
 
 ## Related work
 
-For solving sparse graphical model estimation, first-order methods are usually computationally inefficient. For example, *glasso* package [1] is based on blockwise coordinate descent, which is not scalable for high dimensional and large size data. The state-of-the-art package *QUIC* [2] is a second-order algorithm, which performs empirically better. However, it did not exploit the sparse structure and thus is not scalable for high dimensional data. Inspired by the package *PICASSO* [3] of solving sparse generalized linear models, we aim to find a more efficient active set based Newton-type algorithms for solving this problem. In terms of inference on the high-dimensional graphical model, [4] propose a unified framework to quantify local and global inferential uncertainty for high dimensional nonparanormal graphical models. We aim to develop unbiased inference module by incorporating projection operator with the framework in [4].
+For sparse graphical model estimation, first-order methods are usually computationally inefficient. For example, *glasso* package [1] is based on blockwise coordinate descent, which is not scalable for high dimensional and large size data. The state-of-the-art package *QUIC* [2] uses a second-order algorithm, which performs empirically better. However, it did not exploit the sparse structure and thus is not scalable for high dimensional data. Inspired by the package *PICASSO* [3] for estimating sparse generalized linear models, we aim to find a more efficient active set based Newton-type algorithms for solving this problem. In terms of inference on the high-dimensional graphical model, [4] propose a unified framework to quantify local and global inferential uncertainty for high dimensional nonparanormal graphical models. We aim to develop unbiased inference module by incorporating projection operator with the framework in [4].
 
 Similarly, for nonparametric regression and classification models, current work, *SAM* [5] is only based on the proximal gradient method. We expect a Newton-type algorithm can also accelerate the computation. Furthermore, we aim to provide functional penalties to the current package [6] to enrich the functionality.
 
 ## Details of your coding project
 
-The student developer will first do code refactoring. The code of the core part should be implemented by C/C++ and under the support of *Eigen* library. At the same time extensive benchmarking code should be written to ensure the correctness throughout the development. Next student will implement an efficient proximal Newton solver with novel active set updating strategies in R for a class of sparse learning problems, including sparse undirected graphical model estimation (*Huge*), and nonparametric regression and classification model with functional penalties (*SAM*). We aim to improve the performance of existing solvers in terms of CPU time and estimation accuracy on real and synthetic datasets. Then an unbiased statistical inference module will be implemented for *Huge*. Detailed documentation describing the algorithm and its theoretical properties will be provided in the vignettes.
+The student developer will first do code refactoring. The code of the core part should be implemented by C/C++ and under the support of *Eigen* library. At the same time, extensive benchmarking code should be written to ensure the correctness throughout the development. Next student will implement an efficient proximal Newton solver with novel active set updating strategies in R for a class of sparse learning problems, including sparse undirected graphical model estimation (*HUGE*), and nonparametric regression and classification model with functional penalties (*SAM*). We aim to improve the performance of existing solvers in terms of CPU time and estimation accuracy on real and synthetic datasets. Then an unbiased statistical inference module will be implemented for *HUGE*. Detailed documentation describing the algorithm and its theoretical properties will be provided in the vignettes.
 
 ## Expected impact
 
-*Huge*(>161k downloads)  and *SAM* (>13k downloads) are popular R package for sparse learning. With the delivered solvers and function module, these two packages that can solve a wide class of sparse learning problems under the same algorithmic framework and achieve state-of-the-art performance on each individual problem in terms of CPU time and estimation error. Updated *Huge* will also be the first R package that provides inference module for the sparse graphical model.
+*HUGE*(>161k downloads)  and *SAM* (>13k downloads) are popular R package for sparse learning. With the delivered solvers and function module, these two packages that can solve a wide class of sparse learning problems under the same algorithmic framework and achieve state-of-the-art performance on each individual problem in terms of CPU time and estimation error. Updated *HUGE* will also be the first R package that provides inference module for the sparse graphical model.
 
 
 ## Mentors
@@ -44,15 +44,15 @@ Email: lixx1661@umn.edu
 Website: http://people.ece.umn.edu/~lixx1661/  
 GSOC experience: 2014-2016 as a student; 2017 as a mentor  
 
-Both mentors are the original developer of *SAM* and *Huge*
+Both mentors are the original developer of *SAM* and *HUGE*
 
 ## Tests
 
 Students, please do one or more of the following tests before
 contacting the mentors above.
 
-- Easy: Download *Huge* and *SAM*. Test them on a synthetic data set respectively.
-- Medium: For *Huge*, test the performance under different sparsity level. For *SAM*, add pairwise correlation between columns in the dataset and check how the different solvers perform with highly correlated feature columns.
+- Easy: Download *HUGE* and *SAM*. Test them on a synthetic data set respectively.
+- Medium: For *HUGE*, test the performance under different sparsity level. For *SAM*, add pairwise correlation between columns in the dataset and check how the different solvers perform with highly correlated feature columns.
 - Hard: Since the core code should be implemented in C/C++. Write a simple package implementing Matrix multiplication. The main code should use C/C++.
 
 ## Solutions of tests
