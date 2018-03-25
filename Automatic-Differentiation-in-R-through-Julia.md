@@ -16,7 +16,7 @@ for forward mode AD and
 [`ReverseDiff.jl`](https://github.com/JuliaDiff/ReverseDiff.jl)
 for reverse mode AD.
 The aim of this project is to develop an R wrapper for the `Julia` AD packages
-`ForwardDiff.jl` and `ReverseDiff.jl` by the use of R packages which embedds `Julia`
+`ForwardDiff.jl` and `ReverseDiff.jl` by the use of R packages which embeds `Julia`
 in R like [`JuliaCall`](https://github.com/Non-Contradiction/JuliaCall).
 
 ## Related work
@@ -83,7 +83,9 @@ The project is expected to lead to an R wrapper for `Julia`'s AD packages
 
 John Nash is retired Professor of Management in the Telfer School of Management, University of Ottawa. He has worked for approximately half a century in numerical methods for linear algebra and function minimization, in particular with R. See 'optim()' and packages such as optimx, Rvmmin, Rtnmin, Rcgmin, lbfgsb3 and nlsr. However, he also has been active in trying to simplify and unify access to the tools R makes available, that is, the navigation of the package space.
 
-Hans Werner Borchers
+[Hans Werner Borchers](https://github.com/hwborchers) has experience with `Julia` and `JuliaCall`.
+There is also some notes on using `Julia` and `JuliaCall` 
+on his [github page](https://hwborchers.github.io/).
 
 ## Tests
 
