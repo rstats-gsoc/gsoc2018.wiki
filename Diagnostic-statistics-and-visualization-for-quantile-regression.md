@@ -51,4 +51,5 @@ contacting the mentors above.
 
 ## Solutions of tests
 
-Students, please post a link to your test results here.
+* Wenjing Wang
+https://github.com/wenjingwang/GSoC-R-2018-Test
