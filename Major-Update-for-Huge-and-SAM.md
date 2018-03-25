@@ -3,14 +3,14 @@
 
 In high-dimensional sparse learning problem, some recent studies have demonstrated the computational superiority of second-order methods over the traditional first-order methods.
 
-In this project, we propose to apply efficient second-order proximal Newton solvers to high-dimensional sparse learning domain. Specifically, we will focus on high-dimensional undirected graphical model estimation and nonparametric regression models with functional penalty.
+In this project, we propose to apply efficient second-order proximal Newton solvers to the high-dimensional sparse learning domain. Specifically, we will focus on high-dimensional undirected graphical model estimation and nonparametric regression models with sparsity induced regularization.
 
 
-Currently, the undirected graphical model packages are also lack of inference module. An inference module containing the model significance (p-value). We propose to develop an efficient unbiased inference module for our solver. In particular, we consider the problems of testing the presence of a single edge and constructing a uniform confidence subgraph.
+Currently, the undirected graphical model packages are also lack of inference module. An inference module contains the model significance (p-value). We propose to develop an efficient unbiased inference module for our solver. In particular, we consider the problems of testing the presence of a single edge and constructing a uniform confidence subgraph.
 
-For nonparametric regression models, the current solver is based on proximal gradient method, which is not efficient. We expect a proximal newton method with blockwise coordinate descent could accelerate the algorithm.  Furthermore, we aim to incorporate the current with functional penalties which enjoys great statistical properties.
+For nonparametric regression models, the current solver is based on the proximal gradient method, which is not efficient. Our preliminary simulation shows that the proximal newton method with blockwise coordinate descent can accelerate the algorithm compared with the first order counterparts. Furthermore, we aim to incorporate the current with functional penalties which enjoys great statistical properties.
 
-The new solvers and new modules will be integrated into two existing popular packages: *HUGE* and *SAM*
+The new solvers and new modules will be integrated into two existing popular packages: *huge: High-dimensional Undirected Graph Estimation* and *SAM: Sparse Additive Modeling*
 
 
 ## Related work
@@ -34,16 +34,16 @@ Students, please contact mentors below after completing at least one
 of the tests below.
 
 - Primary mentor:  
-Tuo Zhao, Assistant Professor in School of Industrial and Systems Engineering at Georgia Institute of Technology.    
+Tuo Zhao, Assistant Professor, in School of Industrial and Systems Engineering at Georgia Institute of Technology.    
 Email: tourzhao@gatech.edu   
 Website: www2.isye.gatech.edu/~tzhao80/  
-GSOC experience: 2011-2013 as student; 2014-2017 as mentor
+GSOC experience: 2011-2013 as a student; 2014-2017 as a mentor  
 
-- Secondary mentor
-Xingguo Li, Postdoctoral Researcher, in the Department of Computer Science, Princeton University.  
+- Secondary mentor  
+Xingguo Li, fifth Ph.D. candidate, in the Department of Electrical and Computer Engineering, University of Minnesota.  
 Email: lixx1661@umn.edu  
-Website: www.tc.umn.edu/~lixx1661/  
-GSOC experience: 2014-2016 as student; 2017 as mentor
+Website: http://people.ece.umn.edu/~lixx1661/  
+GSOC experience: 2014-2016 as a student; 2017 as a mentor  
 
 Both mentors are the original developer of *SAM* and *Huge*
 
