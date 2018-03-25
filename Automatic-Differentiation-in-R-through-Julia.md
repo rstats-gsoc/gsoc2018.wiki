@@ -85,8 +85,6 @@ John Nash is retired Professor of Management in the Telfer School of Management,
 
 Hans Werner Borchers
 
-Erin Hodgess
-
 ## Tests
 
 Students, please do one or more of the following tests before contacting the mentors above.
