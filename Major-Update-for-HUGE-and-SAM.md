@@ -1,12 +1,11 @@
 
 ## Background
 
-In high-dimensional sparse learning problem, some recent studies have demonstrated the computational superiority of second-order methods over the traditional first-order methods.
+In high-dimensional sparse learning problems, some recent studies have demonstrated the computational superiority of second-order methods over the first-order methods.
 
 In this project, we propose to apply efficient second-order proximal Newton solvers to the high-dimensional sparse learning domain. Specifically, we will focus on high-dimensional undirected graphical model estimation and nonparametric regression models with sparsity induced regularization.
 
-
-Currently, the undirected graphical model packages are also lack of inference module. An inference module contains the model significance (p-value). We propose to develop an efficient unbiased inference module for our solver. In particular, we consider the problems of testing the presence of a single edge and constructing a uniform confidence subgraph.
+Currently, the undirected graphical model packages are also lack of inference module. An inference module contains the model significance (p-value) and confidence interval. We propose to develop an efficient unbiased inference module for our solver. In particular, we consider the problems of testing the presence of a single edge and constructing a uniform confidence subgraph.
 
 For nonparametric regression models, the current solver is based on the proximal gradient method, which is not efficient. Our preliminary simulation shows that the proximal newton method with blockwise coordinate descent can accelerate the algorithm compared with the first order counterparts. Furthermore, we aim to incorporate the current with functional penalties which enjoys great statistical properties.
 
@@ -15,7 +14,7 @@ The new solvers and new modules will be integrated into two existing popular pac
 
 ## Related work
 
-R packages for solving sparse graphical model estimation using first-order methods are usually computationally inefficient. For example, the *glasso* package [1] is based on blockwise coordinate descent, which is not able to directly scale efficiently for high dimensional problems. The state-of-the-art package *QUIC* [2] is a second-order algorithms, which perform empirically better. However, it did not exploit the sparse structure. Inspired by the package *PICASSO* [3] of solving sparse generalized linear model, we aim to find a more efficient active set based Newton-type algorithms for solving this problem. In terms of inference on high-dimensional  graphical model, [4] propose a unified framework to quantify local and global inferential uncertainty for high dimensional nonparanormal graphical models. We aim to develop unbiased inference module by incorporating projection operator with the framework in [4].
+For solving sparse graphical model estimation, first-order methods are usually computationally inefficient. For example, *glasso* package [1] is based on blockwise coordinate descent, which is not scalable for high dimensional and large size data. The state-of-the-art package *QUIC* [2] is a second-order algorithm, which performs empirically better. However, it did not exploit the sparse structure and thus is not scalable for high dimensional data. Inspired by the package *PICASSO* [3] of solving sparse generalized linear models, we aim to find a more efficient active set based Newton-type algorithms for solving this problem. In terms of inference on the high-dimensional graphical model, [4] propose a unified framework to quantify local and global inferential uncertainty for high dimensional nonparanormal graphical models. We aim to develop unbiased inference module by incorporating projection operator with the framework in [4].
 
 Similarly, for nonparametric regression and classification models, current work, *SAM* [5] is only based on the proximal gradient method. We expect a Newton-type algorithm can also accelerate the computation. Furthermore, we aim to provide functional penalties to the current package [6] to enrich the functionality.
 
