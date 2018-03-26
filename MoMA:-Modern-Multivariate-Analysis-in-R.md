@@ -187,6 +187,8 @@ check` without any `WARNING(s)` or `ERROR(s)`.
 
 [Solution](https://github.com/Banana1530/MoMA/blob/master/SFPCS.pdf) - Luofeng Liao
 
+[Solution](https://github.com/Rongpeng/SFPCA) - [Rongpeng Li](https://github.com/Rongpeng)
+
 ## Coding Milestones
 
 ### Community Bonding Period
