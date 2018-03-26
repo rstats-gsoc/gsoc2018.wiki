@@ -32,17 +32,18 @@ The student developer will first do code refactoring. The code of the core part 
 Students, please contact mentors below after completing at least one
 of the tests below.
 
-- Primary mentor:  
+- Primary mentor
+Xingguo Li, fifth Ph.D. candidate, in the Department of Electrical and Computer Engineering, University of Minnesota.  
+Email: lixx1661@umn.edu  
+Website: http://people.ece.umn.edu/~lixx1661/  
+GSOC experience: 2014-2016 as a student; 2017 as a mentor  
+
+- Secondary mentor  
 Tuo Zhao, Assistant Professor, in School of Industrial and Systems Engineering at Georgia Institute of Technology.    
 Email: tourzhao@gatech.edu   
 Website: www2.isye.gatech.edu/~tzhao80/  
 GSOC experience: 2011-2013 as a student; 2014-2017 as a mentor  
 
-- Secondary mentor  
-Xingguo Li, fifth Ph.D. candidate, in the Department of Electrical and Computer Engineering, University of Minnesota.  
-Email: lixx1661@umn.edu  
-Website: http://people.ece.umn.edu/~lixx1661/  
-GSOC experience: 2014-2016 as a student; 2017 as a mentor  
 
 Both mentors are the original developer of *SAM* and *HUGE*
 
