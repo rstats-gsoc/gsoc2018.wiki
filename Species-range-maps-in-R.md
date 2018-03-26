@@ -82,4 +82,4 @@ Ignasi Montero Serra [Test](https://github.com/monteroserra/Species-Distribution
 
 Justin Pomeranz [Tests](https://github.com/Jpomz/Species-range-map)
 
-Xiaodan Lyu [Test Results](http://rpubs.com/lyux/gscoc2018_test)
+[Xiaodan Lyu](http://annielyu.com/) [Test Results](http://rpubs.com/lyux/gscoc2018_test)
