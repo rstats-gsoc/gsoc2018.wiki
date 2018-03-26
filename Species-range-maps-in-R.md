@@ -81,3 +81,5 @@ Neetu Shah - [Test Result](https://github.com/Neetu111/Species-Range-Maps-in-R)
 Ignasi Montero Serra [Test](https://github.com/monteroserra/Species-Distribution-Ranges)
 
 Justin Pomeranz [Tests](https://github.com/Jpomz/Species-range-map)
+
+Xiaodan Lyu [Test Results](http://rpubs.com/lyux/gscoc2018_test)
