@@ -36,7 +36,9 @@ The student applicants must be familiar or familiarize themselves with the worki
 ### Mentors
 
 * Robin Kohze <robin@kohze.com> is author and maintainer of the Firedata package and was a GSOC student with the R organization 2016 and 2017. He is also part of the https://r-codes.com/ open source project sharing platform.  
-* Samuel Schmidt <samuelschmidt218@gmail.com> is a biochemist and statistician at Cornell University. He was a GSOC mentor with the R organization in 2016 and 2017. 
+* Samuel Schmidt <samuelschmidt218@gmail.com> is a biochemist and statistician at Cornell University. He was a GSoC mentor with the R organization in 2016 and 2017. 
+* Laurent Gatto <lg390@cam.ac.uk> is a data scientist and leading the Computational Preoteomics Unit at Cambridge University. He was a GSoC mentor with the R organization for the mzR bioconductor package.
+* Bert Jehoul <bert@openknowledge.be> works at the open knowledge organisation in Belgium and is interested in a wider adaption of the R fireData package and the integration of into openCPU web applications.
 
 ### Tests
 
