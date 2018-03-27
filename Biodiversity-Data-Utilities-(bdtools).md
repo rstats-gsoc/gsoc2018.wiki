@@ -39,5 +39,5 @@ Students, please contact mentors below after completing at least one of the test
 
 Students, please post a link to your test results here.
 
-Gayan Seneviratna | [Github](https://github.com/guyawn/bdtools-application) | [Visualisation dashboard](https://gayan.shinyapps.io/chiroptera/). 
+Gayan Seneviratna | [Github](https://github.com/guyawn/bdtools-application) | [Visualisation dashboard](https://gayan.shinyapps.io/chiroptera/).   
 Povilas Gibas - [Test solutions](https://github.com/PoGibas/gsoc2018_bdtools_application)
