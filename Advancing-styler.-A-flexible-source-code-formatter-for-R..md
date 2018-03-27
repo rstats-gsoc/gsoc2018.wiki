@@ -167,3 +167,6 @@ the mentors above. As far as the workflow goes:
 # Solutions of tests
 
 Students, please post a link to your test results here.
+
+[Hong Shao Yang](https://github.com/hongshaoyang)
+- [Easy test](https://github.com/hongshaoyang/styler/blob/hongshaoyang-easy/vignettes/gsoc_proposal/gsoc_explanation.Rmd)
