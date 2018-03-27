@@ -45,4 +45,5 @@ Students, please contact mentors below after completing at least one of the test
 * Hard: Propse a scheme for managing hunderds of data checks in R.
 
 ## Solutions of tests
-Students, please post a link to your test results here
+Students, please post a link to your test results here   
+Povilas Gibas - [Test solutions](https://github.com/PoGibas/gsoc2018_bdtools_application)
