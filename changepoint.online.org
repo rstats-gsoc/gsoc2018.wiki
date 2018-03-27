@@ -57,3 +57,14 @@ University: Lancaster University
 Course: BSc Mathematics and Statistics
 
 Solution to Easy Test: [[https://github.com/AndrewC1998/changepoint.online-tests][Easy Test]]
+
+
+Name: Daniel Morales
+
+Email: dm9450@gmail.com
+
+University: Instituto Tecnológico de Querétaro
+
+Degree: Computer Systems Engineering
+
+Solution to Easy Test: [[https://github.com/dm9450/GSoC2018-changepoint.online][Easy Test]]
