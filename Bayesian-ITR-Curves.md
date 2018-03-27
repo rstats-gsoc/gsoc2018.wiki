@@ -46,5 +46,5 @@ Yanbo Xu: [code link](https://github.com/yanboxu/GSoC-test)
 
 ## References
 [1] MIMIC-III, a freely accessible critical care database. Johnson AEW, Pollard TJ, Shen L, Lehman L, Feng M, Ghassemi M, Moody B, Szolovits P, Celi LA, and Mark RG. Scientific Data (2016). DOI: 10.1038/sdata.2016.35. Available at: http://www.nature.com/articles/sdata201635
-[2] Xu, Y., Xu, Y. and Saria, S., 2016. A Bayesian Nonparametic Approach for Estimating Individualized Treatment-Response Curves. arXiv preprint arXiv:1608.05182. [accepted with minor revision by Journal of
+[2] Xu, Y., Xu, Y. and Saria, S., 2016. A Bayesian Nonparametic Approach for Estimating Individualized Treatment-Response Curves. arXiv preprint arXiv:1608.05182. [tentatively accepted by Journal of
 Machine Learning Research]
