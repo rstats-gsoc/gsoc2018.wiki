@@ -21,13 +21,13 @@ Current packages are limited to point-in-time estimates of treatment effects at 
 ## Mentors
 Students, please contact mentors below after completing at least one of the tests below.
 
--- Yanxun Xu
+- Yanxun Xu
 Assistant Professor in Department of Applied Mathematics and Statistics at Johns Hopkins University.  
 Email: yanxun.xu@jhu.edu 
 Website: http://www.ams.jhu.edu/~yxu70/
 Co-author of [2]
 
--- Xingguo Li
+- Xingguo Li
 Fifth-year Ph.D. candidate, in the Department of Electrical and Computer Engineering, University of Minnesota.
 Email: lixx1661@umn.edu
 Website: http://people.ece.umn.edu/~lixx1661/
@@ -36,10 +36,12 @@ GSOC experience: 2014-2016 as a student; 2017 as a mentor
 ## Tests
 
 Students, please do one or more of the following tests before contacting the mentors above.
-Medium: Write a R script to implement MCMC inference algorithm for Dirichlet Process Mixture model, which should also include a success test on simulated data. DPM is one of the fundamental components in ITR implementation.
-Hard: Write a R wrapper and use Rcpp to code the MCMC inference for DPM. The inference in this project need to be fully implemented in Rcpp.
 
-Solutions of tests
+- Medium: Write a R script to implement MCMC inference algorithm for Dirichlet Process Mixture model, which should also include a success test on simulated data. DPM is one of the fundamental components in ITR implementation.
+
+- Hard: Write a R wrapper and use Rcpp to code the MCMC inference for DPM. The inference in this project need to be fully implemented in Rcpp.
+
+## Solutions of tests
 Students, please post a link to your test results here.
 
 Yanbo Xu: [code link](https://github.com/yanboxu/GSoC-test)
