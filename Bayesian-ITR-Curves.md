@@ -21,15 +21,25 @@ Current packages are limited to point-in-time estimates of treatment effects at 
 ## Mentors
 Students, please contact mentors below after completing at least one of the tests below.
 
-- Yanxun Xu, Assistant Professor in Department of Applied Mathematics and Statistics at Johns Hopkins University.
-  Email: yanxun.xu@jhu.edu 
-  Website: http://www.ams.jhu.edu/~yxu70/
-  Co-author of [2]
+- Yanxun Xu
 
-- Xingguo Li, Fifth-year Ph.D. candidate, in the Department of Electrical and Computer Engineering, University of Minnesota.
-  Email: lixx1661@umn.edu
-  Website: http://people.ece.umn.edu/~lixx1661/
-  GSOC experience: 2014-2016 as a student; 2017 as a mentor
+Assistant Professor in Department of Applied Mathematics and Statistics at Johns Hopkins University.
+  
+Email: yanxun.xu@jhu.edu 
+  
+Website: http://www.ams.jhu.edu/~yxu70/
+  
+Co-author of [2]
+
+- Xingguo Li
+
+Fifth-year Ph.D. candidate, in the Department of Electrical and Computer Engineering, University of Minnesota.
+  
+Email: lixx1661@umn.edu
+  
+Website: http://people.ece.umn.edu/~lixx1661/
+  
+GSOC experience: 2014-2016 as a student; 2017 as a mentor
 
 ## Tests
 
