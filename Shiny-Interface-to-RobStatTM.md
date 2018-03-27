@@ -1,0 +1,1 @@
+see [RobStatTM Shiny Interface GSOC 2018.pdf](https://github.com/GregoryBrownson/RobStatTM-GUI/blob/master/GSoC%20Project%20Proposal/RobStatTM%20Shiny%20Interface%20GSOC%202018.pdf)
