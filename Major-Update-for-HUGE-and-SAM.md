@@ -7,7 +7,7 @@ In this project, we propose to apply efficient second-order proximal Newton solv
 
 Currently, the undirected graphical model packages are also lack of inference module. An inference module contains the model significance (p-value) and confidence interval. We propose to develop an efficient unbiased inference module for our solver. In particular, we consider the problems of testing the presence of a single edge and constructing a uniform confidence subgraph.
 
-For nonparametric regression models, the current solver is based on the proximal gradient method, which is not efficient. Our preliminary simulation shows that the proximal newton method with blockwise coordinate descent can accelerate the algorithm compared with the first order counterparts. Furthermore, we aim to incorporate the current with functional penalties which enjoys great statistical properties.
+For nonparametric regression models, the current solver is based on the proximal gradient method, which is not efficient. Our preliminary simulation shows that the proximal newton method with blockwise coordinate descent can accelerate the algorithm compared with the first order counterparts. Furthermore, we aim to incorporate the current with spasity inducing regularization which enjoys great statistical properties.
 
 The new solvers and new modules will be integrated into two existing popular packages: *HUGE: High-dimensional Undirected Graph Estimation* and *SAM: Sparse Additive Modeling*
 
@@ -38,7 +38,13 @@ Email: lixx1661@umn.edu
 Website: http://people.ece.umn.edu/~lixx1661/  
 GSOC experience: 2014-2016 as a student; 2017 as a mentor  
 
-- Secondary mentor  
+- Secondary mentor
+Jian Ge, fourth year Ph.D. candidate, Department of Operations Research and Financial Engineering at Princeton University, 
+Email: jasonge@princeton.edu   
+Github: https://github.com/jasonge27
+GSOC experience: 2017 as a student developer
+
+- Tertiary mentor  
 Tuo Zhao, Assistant Professor, in School of Industrial and Systems Engineering at Georgia Institute of Technology.    
 Email: tourzhao@gatech.edu   
 Website: www2.isye.gatech.edu/~tzhao80/  
