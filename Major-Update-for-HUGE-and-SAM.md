@@ -51,7 +51,7 @@ Website: www2.isye.gatech.edu/~tzhao80/
 GSOC experience: 2011-2013 as a student; 2014-2017 as a mentor  
 
 
-Both mentors are the original developer of *SAM* and *HUGE*
+Xingguo Li and Tuo Zhao are the original developer of *SAM* and *HUGE*
 
 ## Tests
 
