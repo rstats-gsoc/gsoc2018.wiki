@@ -33,7 +33,7 @@ Students, please contact mentors below after completing at least one
 of the tests below.
 
 - Primary mentor
-Xingguo Li, fifth Ph.D. candidate, in the Department of Electrical and Computer Engineering, University of Minnesota.  
+Xingguo Li, fifth year Ph.D. candidate, in the Department of Electrical and Computer Engineering, University of Minnesota.  
 Email: lixx1661@umn.edu  
 Website: http://people.ece.umn.edu/~lixx1661/  
 GSOC experience: 2014-2016 as a student; 2017 as a mentor  
