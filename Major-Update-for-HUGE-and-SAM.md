@@ -39,7 +39,7 @@ Website: http://people.ece.umn.edu/~lixx1661/
 GSOC experience: 2014-2016 as a student; 2017 as a mentor  
 
 - Secondary mentor
-Jian Ge, fourth year Ph.D. candidate, Department of Operations Research and Financial Engineering at Princeton University, 
+Jason Ge, fourth year Ph.D. candidate, Department of Operations Research and Financial Engineering at Princeton University, 
 Email: jasonge@princeton.edu   
 Github: https://github.com/jasonge27
 GSOC experience: 2017 as a student developer
